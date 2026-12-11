@@ -1,0 +1,500 @@
+{
+  "slug": "first-secondary",
+  "title": "First Secondary · Past Simple & Past Continuous",
+  "subtitle": "Unit 1 · Exercises on Language",
+  "durationMinutes": 30,
+  "maxAttempts": 3,
+  "windowDays": 5,
+  "questions": [
+    {
+      "position": 1,
+      "type": "mcq",
+      "section": "Part 1 · Choose the correct answer",
+      "prompt": "Leila ____ the present and read the card put inside.",
+      "options": [
+        "opened",
+        "has opened",
+        "was opening",
+        "opens"
+      ],
+      "correct": 0,
+      "points": 1
+    },
+    {
+      "position": 2,
+      "type": "mcq",
+      "section": "Part 1 · Choose the correct answer",
+      "prompt": "I ____ that it was his birthday yesterday.",
+      "options": [
+        "forget",
+        "forgets",
+        "forgot",
+        "forgetting"
+      ],
+      "correct": 2,
+      "points": 1
+    },
+    {
+      "position": 3,
+      "type": "mcq",
+      "section": "Part 1 · Choose the correct answer",
+      "prompt": "The ancient Egyptians ____ the world what civilization was.",
+      "options": [
+        "have taught",
+        "teach",
+        "were teaching",
+        "taught"
+      ],
+      "correct": 3,
+      "points": 1
+    },
+    {
+      "position": 4,
+      "type": "mcq",
+      "section": "Part 1 · Choose the correct answer",
+      "prompt": "How long ago ____ you finish the project?",
+      "options": [
+        "were",
+        "did",
+        "have",
+        "will"
+      ],
+      "correct": 1,
+      "points": 1
+    },
+    {
+      "position": 5,
+      "type": "mcq",
+      "section": "Part 1 · Choose the correct answer",
+      "prompt": "The crime ____ last night.",
+      "options": [
+        "was committed",
+        "was committing",
+        "committed",
+        "has committed"
+      ],
+      "correct": 0,
+      "points": 1
+    },
+    {
+      "position": 6,
+      "type": "mcq",
+      "section": "Part 1 · Choose the correct answer",
+      "prompt": "I ____ my friend two days ago.",
+      "options": [
+        "have last met",
+        "met lately",
+        "last met",
+        "latest met"
+      ],
+      "correct": 2,
+      "points": 1
+    },
+    {
+      "position": 7,
+      "type": "mcq",
+      "section": "Part 1 · Choose the correct answer",
+      "prompt": "Rokia started school two weeks ____.",
+      "options": [
+        "for",
+        "lately",
+        "since",
+        "ago"
+      ],
+      "correct": 3,
+      "points": 1
+    },
+    {
+      "position": 8,
+      "type": "mcq",
+      "section": "Part 1 · Choose the correct answer",
+      "prompt": "Omar always ____ first at school when he was young.",
+      "options": [
+        "comes",
+        "came",
+        "come",
+        "was coming"
+      ],
+      "correct": 1,
+      "points": 1
+    },
+    {
+      "position": 9,
+      "type": "mcq",
+      "section": "Part 1 · Choose the correct answer",
+      "prompt": "I'd rather you ____ at home tonight.",
+      "options": [
+        "stay",
+        "to stay",
+        "staying",
+        "stayed"
+      ],
+      "correct": 3,
+      "points": 1
+    },
+    {
+      "position": 10,
+      "type": "mcq",
+      "section": "Part 1 · Choose the correct answer",
+      "prompt": "I'd rather you ____ out tonight.",
+      "options": [
+        "don't go",
+        "not to go",
+        "didn't go",
+        "won't go"
+      ],
+      "correct": 2,
+      "points": 1
+    },
+    {
+      "position": 11,
+      "type": "mcq",
+      "section": "Part 1 · Choose the correct answer",
+      "prompt": "He ____ for an exam all last night.",
+      "options": [
+        "was studying",
+        "studied",
+        "was studied",
+        "has studied"
+      ],
+      "correct": 0,
+      "points": 1
+    },
+    {
+      "position": 12,
+      "type": "mcq",
+      "section": "Part 1 · Choose the correct answer",
+      "prompt": "It ____ all day yesterday, so I stayed at home.",
+      "options": [
+        "has rained",
+        "is raining",
+        "rained",
+        "was raining"
+      ],
+      "correct": 3,
+      "points": 1
+    },
+    {
+      "position": 13,
+      "type": "mcq",
+      "section": "Part 1 · Choose the correct answer",
+      "prompt": "Over last week, they ____ hard from Monday to Friday.",
+      "options": [
+        "working",
+        "worked",
+        "were working",
+        "used to work"
+      ],
+      "correct": 1,
+      "points": 1
+    },
+    {
+      "position": 14,
+      "type": "mcq",
+      "section": "Part 1 · Choose the correct answer",
+      "prompt": "What ____ you doing when I phoned you yesterday?",
+      "options": [
+        "were",
+        "are",
+        "did",
+        "had"
+      ],
+      "correct": 0,
+      "points": 1
+    },
+    {
+      "position": 15,
+      "type": "mcq",
+      "section": "Part 1 · Choose the correct answer",
+      "prompt": "Mr. Ramy ____ his wife when he dropped his mobile.",
+      "options": [
+        "called",
+        "was calling",
+        "was called",
+        "has called"
+      ],
+      "correct": 1,
+      "points": 1
+    },
+    {
+      "position": 16,
+      "type": "mcq",
+      "section": "Part 1 · Choose the correct answer",
+      "prompt": "While Rodayna was going home, she ____ her friends.",
+      "options": [
+        "was meeting",
+        "had met",
+        "met",
+        "meets"
+      ],
+      "correct": 2,
+      "points": 1
+    },
+    {
+      "position": 17,
+      "type": "mcq",
+      "section": "Part 1 · Choose the correct answer",
+      "prompt": "When Ahmed arrived home, mother ____ lunch.",
+      "options": [
+        "serves",
+        "had served",
+        "was served",
+        "was serving"
+      ],
+      "correct": 3,
+      "points": 1
+    },
+    {
+      "position": 18,
+      "type": "mcq",
+      "section": "Part 1 · Choose the correct answer",
+      "prompt": "While I ____ for the train at the station, I met one of my old friends.",
+      "options": [
+        "was waiting",
+        "wait",
+        "waited",
+        "waiting"
+      ],
+      "correct": 0,
+      "points": 1
+    },
+    {
+      "position": 19,
+      "type": "mcq",
+      "section": "Part 1 · Choose the correct answer",
+      "prompt": "While ____ a movie, I fell asleep.",
+      "options": [
+        "was watching",
+        "watched",
+        "watching",
+        "being watched"
+      ],
+      "correct": 2,
+      "points": 1
+    },
+    {
+      "position": 20,
+      "type": "mcq",
+      "section": "Part 1 · Choose the correct answer",
+      "prompt": "I was looking out of the window when the accident ____.",
+      "options": [
+        "happens",
+        "happened",
+        "had happened",
+        "was happening"
+      ],
+      "correct": 1,
+      "points": 1
+    },
+    {
+      "position": 21,
+      "type": "mcq",
+      "section": "Part 1 · Choose the correct answer",
+      "prompt": "Dinner ____ when the guests arrived.",
+      "options": [
+        "was being served",
+        "was serving",
+        "is served",
+        "has been served"
+      ],
+      "correct": 0,
+      "points": 1
+    },
+    {
+      "position": 22,
+      "type": "mcq",
+      "section": "Part 1 · Choose the correct answer",
+      "prompt": "Joury ____ her room while Adam was watching TV.",
+      "options": [
+        "tidied",
+        "had tided",
+        "was tidying",
+        "is tidying"
+      ],
+      "correct": 2,
+      "points": 1
+    },
+    {
+      "position": 23,
+      "type": "mcq",
+      "section": "Part 1 · Choose the correct answer",
+      "prompt": "We were doing our homework while our little brother ____ TV.",
+      "options": [
+        "is watching",
+        "watches",
+        "has watched",
+        "was watching"
+      ],
+      "correct": 3,
+      "points": 1
+    },
+    {
+      "position": 24,
+      "type": "mcq",
+      "section": "Part 1 · Choose the correct answer",
+      "prompt": "While he was finishing one story, he ____ of another.",
+      "options": [
+        "thought",
+        "was thinking",
+        "used to think",
+        "is thinking"
+      ],
+      "correct": 1,
+      "points": 1
+    },
+    {
+      "position": 25,
+      "type": "mcq",
+      "section": "Part 1 · Choose the correct answer",
+      "prompt": "I got my degree ____ 2020.",
+      "options": [
+        "in",
+        "since",
+        "during",
+        "at"
+      ],
+      "correct": 0,
+      "points": 1
+    },
+    {
+      "position": 26,
+      "type": "mcq",
+      "section": "Part 1 · Choose the correct answer",
+      "prompt": "____ the match, the player fell and broke his leg.",
+      "options": [
+        "While",
+        "When",
+        "Just as",
+        "During"
+      ],
+      "correct": 3,
+      "points": 1
+    },
+    {
+      "position": 27,
+      "type": "mcq",
+      "section": "Part 1 · Choose the correct answer",
+      "prompt": "Did anybody come to see me ____ I was out?",
+      "options": [
+        "during",
+        "while",
+        "since",
+        "on"
+      ],
+      "correct": 1,
+      "points": 1
+    },
+    {
+      "position": 28,
+      "type": "mcq",
+      "section": "Part 1 · Choose the correct answer",
+      "prompt": "I was reading a detective story ____ I heard a noise.",
+      "options": [
+        "at the time",
+        "while",
+        "when",
+        "because"
+      ],
+      "correct": 2,
+      "points": 1
+    },
+    {
+      "position": 29,
+      "type": "mcq",
+      "section": "Part 1 · Choose the correct answer",
+      "prompt": "I managed to talk to the manager ____ he was leaving.",
+      "options": [
+        "just as",
+        "during",
+        "on",
+        "before"
+      ],
+      "correct": 0,
+      "points": 1
+    },
+    {
+      "position": 30,
+      "type": "mcq",
+      "section": "Part 1 · Choose the correct answer",
+      "prompt": "While we ____ in the park, our children were playing around us.",
+      "options": [
+        "were being",
+        "had been",
+        "were",
+        "are"
+      ],
+      "correct": 2,
+      "points": 1
+    },
+    {
+      "position": 31,
+      "type": "mcq",
+      "section": "Part 1 · Choose the correct answer",
+      "prompt": "I ____ how to swim at the age of 5.",
+      "options": [
+        "was knowing",
+        "knew",
+        "had known",
+        "have known"
+      ],
+      "correct": 1,
+      "points": 1
+    },
+    {
+      "position": 32,
+      "type": "mcq",
+      "section": "Part 1 · Choose the correct answer",
+      "prompt": "When I was young, I never ____ any ambition.",
+      "options": [
+        "have had",
+        "was having",
+        "don't have",
+        "had"
+      ],
+      "correct": 3,
+      "points": 1
+    },
+    {
+      "position": 33,
+      "type": "mcq",
+      "section": "Part 1 · Choose the correct answer",
+      "prompt": "We ____ some beautiful fish in the Red Sea last summer.",
+      "options": [
+        "were seeing",
+        "had seen",
+        "saw",
+        "seeing"
+      ],
+      "correct": 2,
+      "points": 1
+    },
+    {
+      "position": 34,
+      "type": "mcq",
+      "section": "Part 1 · Choose the correct answer",
+      "prompt": "I ____ up early in the morning at my first school.",
+      "options": [
+        "used to get",
+        "was getting",
+        "got always",
+        "used to getting"
+      ],
+      "correct": 0,
+      "points": 1
+    },
+    {
+      "position": 35,
+      "type": "mcq",
+      "section": "Part 1 · Choose the correct answer",
+      "prompt": "They used to go to parties, but now they ____.",
+      "options": [
+        "haven't",
+        "don't",
+        "aren't",
+        "doesn't"
+      ],
+      "correct": 1,
+      "points": 1
+    }
+  ]
+}

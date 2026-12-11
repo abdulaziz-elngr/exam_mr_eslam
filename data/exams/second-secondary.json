@@ -1,0 +1,411 @@
+{
+  "slug": "second-secondary",
+  "title": "Second Secondary · General Exercises",
+  "subtitle": "Unit 3 · Vocabulary, Linkers & Writing",
+  "durationMinutes": 30,
+  "maxAttempts": 3,
+  "windowDays": 5,
+  "questions": [
+    {
+      "position": 1,
+      "type": "mcq",
+      "section": "Part 1 · Choose the correct answer from a, b, c, or d",
+      "prompt": "The tomb's walls were ____ with hieroglyphs that told the story of the pharaoh's life and reign.",
+      "options": [
+        "repaired",
+        "painted",
+        "inscribed",
+        "appeared"
+      ],
+      "correct": 2,
+      "points": 1
+    },
+    {
+      "position": 2,
+      "type": "mcq",
+      "section": "Part 1 · Choose the correct answer from a, b, c, or d",
+      "prompt": "The audience was ____ by the young musician's amazing performance.",
+      "options": [
+        "struck",
+        "hidden",
+        "amazing",
+        "lost"
+      ],
+      "correct": 0,
+      "points": 1
+    },
+    {
+      "position": 3,
+      "type": "mcq",
+      "section": "Part 1 · Choose the correct answer from a, b, c, or d",
+      "prompt": "The museum's collection includes ancient ____ dating back thousands of years, such as pottery, tools, and jewelry.",
+      "options": [
+        "documents",
+        "inscriptions",
+        "vehicles",
+        "artifacts"
+      ],
+      "correct": 3,
+      "points": 1
+    },
+    {
+      "position": 4,
+      "type": "mcq",
+      "section": "Part 1 · Choose the correct answer from a, b, c, or d",
+      "prompt": "The manager explained that improving customer service was the company's main ____ this year.",
+      "options": [
+        "celebration",
+        "reward",
+        "reality",
+        "priority"
+      ],
+      "correct": 3,
+      "points": 1
+    },
+    {
+      "position": 5,
+      "type": "mcq",
+      "section": "Part 1 · Choose the correct answer from a, b, c, or d",
+      "prompt": "Proper ____ helps doctors keep accurate records of patients' medical histories.",
+      "options": [
+        "transportation",
+        "documentation",
+        "recreation",
+        "decoration"
+      ],
+      "correct": 1,
+      "points": 1
+    },
+    {
+      "position": 6,
+      "type": "mcq",
+      "section": "Part 1 · Choose the correct answer from a, b, c, or d",
+      "prompt": "The school sent an official letter to parents explaining the new rules. The synonym of the adjective “official” is “____”.",
+      "options": [
+        "formal",
+        "imaginary",
+        "casual",
+        "verbal"
+      ],
+      "correct": 0,
+      "points": 1
+    },
+    {
+      "position": 7,
+      "type": "mcq",
+      "section": "Part 1 · Choose the correct answer from a, b, c, or d",
+      "prompt": "Protecting the country's cultural ____ is an important duty for future generations.",
+      "options": [
+        "campaign",
+        "priority",
+        "heritage",
+        "performance"
+      ],
+      "correct": 2,
+      "points": 1
+    },
+    {
+      "position": 8,
+      "type": "mcq",
+      "section": "Part 1 · Choose the correct answer from a, b, c, or d",
+      "prompt": "When eyewitnesses uploaded smartphone videos of the sudden storm before traditional news crews arrived, it was a clear example of citizen journalism. What does “citizen journalism” mean in this sentence?",
+      "options": [
+        "Professional news broadcasts produced by major television networks.",
+        "Public reporting conducted by ordinary people using digital tools and social media.",
+        "Government agencies publishing official press releases and regulations.",
+        "Newspaper delivery services in local neighborhoods."
+      ],
+      "correct": 1,
+      "points": 1
+    },
+    {
+      "position": 9,
+      "type": "mcq",
+      "section": "Part 1 · Choose the correct answer from a, b, c, or d",
+      "prompt": "Without any scientific research to back it up, her theory remained an unsubstantiated claim. What is an “unsubstantiated claim”?",
+      "options": [
+        "An assertion that has not been proven with evidence.",
+        "A statement backed by years of clinical trials.",
+        "A document translated into multiple languages.",
+        "A official law passed by parliament."
+      ],
+      "correct": 0,
+      "points": 1
+    },
+    {
+      "position": 10,
+      "type": "mcq",
+      "section": "Part 1 · Choose the correct answer from a, b, c, or d",
+      "prompt": "He went to sleep immediately ____ watching the match.",
+      "options": [
+        "since",
+        "at",
+        "after",
+        "during"
+      ],
+      "correct": 2,
+      "points": 1
+    },
+    {
+      "position": 11,
+      "type": "mcq",
+      "section": "Part 1 · Choose the correct answer from a, b, c, or d",
+      "prompt": "____ the weather was bad, Ali decided to go out for a walk.",
+      "options": [
+        "Even though",
+        "Because",
+        "Despite",
+        "Nevertheless"
+      ],
+      "correct": 0,
+      "points": 1
+    },
+    {
+      "position": 12,
+      "type": "mcq",
+      "section": "Part 1 · Choose the correct answer from a, b, c, or d",
+      "prompt": "My house is situated exactly ____ the bus station and the stadium.",
+      "options": [
+        "among",
+        "opposite",
+        "inside",
+        "between"
+      ],
+      "correct": 3,
+      "points": 1
+    },
+    {
+      "position": 13,
+      "type": "mcq",
+      "section": "Part 1 · Choose the correct answer from a, b, c, or d",
+      "prompt": "____ my stay in hospital, I lost three kilos.",
+      "options": [
+        "On",
+        "During",
+        "In",
+        "While"
+      ],
+      "correct": 1,
+      "points": 1
+    },
+    {
+      "position": 14,
+      "type": "mcq",
+      "section": "Part 1 · Choose the correct answer from a, b, c, or d",
+      "prompt": "The professor hid the answer sheet ____ a pile of research papers.",
+      "options": [
+        "between",
+        "among",
+        "beside",
+        "opposite"
+      ],
+      "correct": 1,
+      "points": 1
+    },
+    {
+      "position": 15,
+      "type": "mcq",
+      "section": "Part 1 · Choose the correct answer from a, b, c, or d",
+      "prompt": "To prevent overheating, do not place any books or clothes ____ the laptop while it is charging.",
+      "options": [
+        "below",
+        "under",
+        "opposite",
+        "among"
+      ],
+      "correct": 1,
+      "points": 1
+    },
+    {
+      "position": 16,
+      "type": "mcq",
+      "section": "Part 1 · Choose the correct answer from a, b, c, or d",
+      "prompt": "The hikers stopped ____ the foot of the mountain before beginning their climb.",
+      "options": [
+        "over",
+        "on",
+        "in",
+        "at"
+      ],
+      "correct": 3,
+      "points": 1
+    },
+    {
+      "position": 17,
+      "type": "mcq",
+      "section": "Part 1 · Choose the correct answer from a, b, c, or d",
+      "prompt": "____ she had enough money for a bus, Ola chose to walk all the way home.",
+      "options": [
+        "Although",
+        "Thus",
+        "For",
+        "As"
+      ],
+      "correct": 0,
+      "points": 1
+    },
+    {
+      "position": 18,
+      "type": "mcq",
+      "section": "Part 1 · Choose the correct answer from a, b, c, or d",
+      "prompt": "The bottle was ____ the top shelf, out of reach.",
+      "options": [
+        "over",
+        "at",
+        "on",
+        "under"
+      ],
+      "correct": 2,
+      "points": 1
+    },
+    {
+      "position": 19,
+      "type": "mcq",
+      "section": "Part 1 · Choose the correct answer from a, b, c, or d",
+      "prompt": "Choose the correctly punctuated sentence:",
+      "options": [
+        "The museum was crowded; nevertheless visitors enjoyed the exhibits.",
+        "The museum was crowded; nevertheless, visitors enjoyed the exhibits.",
+        "The museum was crowded, nevertheless visitors enjoyed the exhibits.",
+        "The museum was crowded nevertheless, visitors enjoyed the exhibits."
+      ],
+      "correct": 1,
+      "points": 1
+    },
+    {
+      "position": 20,
+      "type": "mcq",
+      "section": "Part 1 · Choose the correct answer from a, b, c, or d",
+      "prompt": "Which of the following topics is most suitable for a discursive essay?",
+      "options": [
+        "How to create a blog",
+        "The causes of climate change",
+        "Should university education be free?",
+        "My favorite holiday destination"
+      ],
+      "correct": 2,
+      "points": 1
+    },
+    {
+      "position": 21,
+      "type": "rewrite",
+      "section": "Part 2 · Rewrite the following sentences using the word(s) in brackets to give the same meaning",
+      "prompt": "Rewrite the sentence using the word in brackets to give the same meaning.",
+      "source": "I started my teaching career when I was 23.",
+      "keyword": "(at)",
+      "accepted": [
+        "I started my teaching career at 23",
+        "I started my teaching career at the age of 23",
+        "I started my teaching career at age 23"
+      ],
+      "extra": [
+        "when",
+        "was",
+        "years"
+      ],
+      "points": 2
+    },
+    {
+      "position": 22,
+      "type": "rewrite",
+      "section": "Part 2 · Rewrite the following sentences using the word(s) in brackets to give the same meaning",
+      "prompt": "Rewrite the sentence using the word in brackets to give the same meaning.",
+      "source": "Despite having a headache, she finished her work on time.",
+      "keyword": "(but)",
+      "accepted": [
+        "She had a headache but she finished her work on time",
+        "She had a headache but she still finished her work on time"
+      ],
+      "extra": [
+        "despite",
+        "having",
+        "although"
+      ],
+      "points": 2
+    },
+    {
+      "position": 23,
+      "type": "rewrite",
+      "section": "Part 2 · Rewrite the following sentences using the word(s) in brackets to give the same meaning",
+      "prompt": "Rewrite the sentence using the word in brackets to give the same meaning.",
+      "source": "Not everyone agrees that the team has played well.",
+      "keyword": "(argued)",
+      "accepted": [
+        "Some people argued that the team hasn't played well",
+        "Some people argued that the team has not played well",
+        "Some argued that the team hasn't played well",
+        "Some argued that the team has not played well"
+      ],
+      "extra": [
+        "everyone",
+        "agrees",
+        "did"
+      ],
+      "points": 2
+    },
+    {
+      "position": 24,
+      "type": "cloze",
+      "section": "Part 3 · Complete the following text with the appropriate structure or vocabulary",
+      "prompt": "Choose the correct word or form for each blank.",
+      "text": "Social media has changed the way people receive and share news. Most users now get their information {1} their phones rather than from traditional newspapers. {2} online news is fast and convenient, it is not always reliable. Stories are often shared {3} seconds of an event happening, leaving no time for proper {4}. Furthermore, {5} framing can mislead readers by showing only part of the truth. It is therefore important to check facts carefully {6} sharing any story online.",
+      "blanks": [
+        {
+          "hint": "(in)",
+          "correct": "on",
+          "wrong": [
+            "at",
+            "by",
+            "of"
+          ]
+        },
+        {
+          "hint": "(During)",
+          "correct": "While",
+          "wrong": [
+            "During",
+            "Despite",
+            "Because"
+          ]
+        },
+        {
+          "hint": "(on)",
+          "correct": "within",
+          "wrong": [
+            "on",
+            "among",
+            "between"
+          ]
+        },
+        {
+          "hint": "(document)",
+          "correct": "documentation",
+          "wrong": [
+            "documents",
+            "documented",
+            "documenting"
+          ]
+        },
+        {
+          "hint": "(select)",
+          "correct": "selective",
+          "wrong": [
+            "selection",
+            "selected",
+            "selecting"
+          ]
+        },
+        {
+          "hint": "(at)",
+          "correct": "before",
+          "wrong": [
+            "at",
+            "during",
+            "since"
+          ]
+        }
+      ],
+      "points": 6
+    }
+  ]
+}

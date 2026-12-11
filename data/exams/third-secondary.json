@@ -1,0 +1,304 @@
+{
+  "slug": "third-secondary",
+  "title": "Third Secondary · Test on Unit 1",
+  "subtitle": "Vocabulary · Reading · Present Perfect · Translation · Writing",
+  "durationMinutes": 30,
+  "maxAttempts": 3,
+  "windowDays": 5,
+  "questions": [
+    {
+      "position": 1,
+      "type": "mcq",
+      "section": "Part 1 · Choose the correct answer from a, b, c, or d  (1 mark each)",
+      "prompt": "She kicks off every meetings with a joke. An antonym for “kicks off” is ____.",
+      "options": [
+        "ends",
+        "starts",
+        "summons",
+        "believes"
+      ],
+      "correct": 0,
+      "points": 1
+    },
+    {
+      "position": 2,
+      "type": "mcq",
+      "section": "Part 1 · Choose the correct answer from a, b, c, or d  (1 mark each)",
+      "prompt": "Mother was angry because the kitchen was in chaos. A synonym for “chaos” is ____.",
+      "options": [
+        "development",
+        "order",
+        "confusion",
+        "harmony"
+      ],
+      "correct": 2,
+      "points": 1
+    },
+    {
+      "position": 3,
+      "type": "mcq",
+      "section": "Part 1 · Choose the correct answer from a, b, c, or d  (1 mark each)",
+      "prompt": "My current job is ____; I don't want to leave it.",
+      "options": [
+        "promoted",
+        "forward",
+        "rewarding",
+        "grumbling"
+      ],
+      "correct": 2,
+      "points": 1
+    },
+    {
+      "position": 4,
+      "type": "mcq",
+      "section": "Part 1 · Choose the correct answer from a, b, c, or d  (1 mark each)",
+      "prompt": "The doctor hurried to ____ the forehead cut which was very deep.",
+      "options": [
+        "smash",
+        "switch",
+        "stitch",
+        "smuggle"
+      ],
+      "correct": 2,
+      "points": 1
+    },
+    {
+      "position": 5,
+      "type": "mcq",
+      "section": "Part 1 · Choose the correct answer from a, b, c, or d  (1 mark each)",
+      "prompt": "The children all ____ when they saw the ghost toy.",
+      "options": [
+        "grew",
+        "groaned",
+        "ground",
+        "managed"
+      ],
+      "correct": 1,
+      "points": 1
+    },
+    {
+      "position": 6,
+      "type": "mcq",
+      "section": "Part 1 · Choose the correct answer from a, b, c, or d  (1 mark each)",
+      "prompt": "The sea ____ three fishermen yesterday; all the village were sad.",
+      "options": [
+        "celebrated",
+        "swallowed",
+        "narrowed",
+        "lent"
+      ],
+      "correct": 1,
+      "points": 1
+    },
+    {
+      "position": 7,
+      "type": "mcq",
+      "section": "Part 1 · Choose the correct answer from a, b, c, or d  (1 mark each)",
+      "prompt": "Using a flexible ____, the doctors carefully removed the coin in the child's stomach.",
+      "options": [
+        "shift",
+        "swipe",
+        "soap",
+        "scope"
+      ],
+      "correct": 3,
+      "points": 1
+    },
+    {
+      "position": 8,
+      "type": "mcq",
+      "section": "Part 1 · Choose the correct answer from a, b, c, or d  (1 mark each)",
+      "prompt": "She was extremely shocked, which made her as ____ as a ghost.",
+      "options": [
+        "whirl",
+        "peel",
+        "plead",
+        "pale"
+      ],
+      "correct": 3,
+      "points": 1
+    },
+    {
+      "position": 9,
+      "type": "mcq",
+      "section": "Part 1 · Choose the correct answer from a, b, c, or d  (1 mark each)",
+      "prompt": "As the students' behaviour is getting worse, there is a/an ____ need for stricter regulation.",
+      "options": [
+        "regular",
+        "normal",
+        "urgent",
+        "sensual"
+      ],
+      "correct": 2,
+      "points": 1
+    },
+    {
+      "position": 10,
+      "type": "mcq",
+      "section": "Part 1 · Choose the correct answer from a, b, c, or d  (1 mark each)",
+      "prompt": "On her way home, she entered a pharmacy to get the ____ filled.",
+      "options": [
+        "description",
+        "prescription",
+        "scripture",
+        "sculpture"
+      ],
+      "correct": 1,
+      "points": 1
+    },
+    {
+      "position": 11,
+      "type": "mcq",
+      "section": "Part 1 · Choose the correct answer from a, b, c, or d  (1 mark each)",
+      "prompt": "Which of the following can be used instead of “Finally”?",
+      "options": [
+        "Summary",
+        "Consequently",
+        "Secondly",
+        "Lastly"
+      ],
+      "correct": 3,
+      "points": 1
+    },
+    {
+      "position": 12,
+      "type": "mcq",
+      "section": "Part 2 · Choose the correct answer from a, b, c, or d  (2 marks each)",
+      "prompt": "This is the best meal I ____.",
+      "options": [
+        "had ever had",
+        "have ever had",
+        "ever have",
+        "have never had"
+      ],
+      "correct": 1,
+      "points": 2
+    },
+    {
+      "position": 13,
+      "type": "mcq",
+      "section": "Part 2 · Choose the correct answer from a, b, c, or d  (2 marks each)",
+      "prompt": "She ____ her friend since she left for London.",
+      "options": [
+        "hasn't seen",
+        "didn't see",
+        "won't see",
+        "doesn't see"
+      ],
+      "correct": 0,
+      "points": 2
+    },
+    {
+      "position": 14,
+      "type": "mcq",
+      "section": "Part 2 · Choose the correct answer from a, b, c, or d  (2 marks each)",
+      "prompt": "It's a month ____ Hind last visited her uncle.",
+      "options": [
+        "for",
+        "since",
+        "of",
+        "to"
+      ],
+      "correct": 1,
+      "points": 2
+    },
+    {
+      "position": 15,
+      "type": "mcq",
+      "section": "Part 2 · Choose the correct answer from a, b, c, or d  (2 marks each)",
+      "prompt": "I ____ my classmates for many years now.",
+      "options": [
+        "have been knowing",
+        "have known",
+        "had known",
+        "had been knowing"
+      ],
+      "correct": 1,
+      "points": 2
+    },
+    {
+      "position": 16,
+      "type": "mcq",
+      "section": "Part 2 · Choose the correct answer from a, b, c, or d  (2 marks each)",
+      "prompt": "My friend ____ a health problem since he lived in that highly polluted area.",
+      "options": [
+        "has had",
+        "had had",
+        "had",
+        "has been"
+      ],
+      "correct": 0,
+      "points": 2
+    },
+    {
+      "position": 17,
+      "type": "mcq",
+      "section": "Part 2 · Choose the correct answer from a, b, c, or d  (2 marks each)",
+      "prompt": "— Have you received a reply to your complaint? — Yes, I ____ it yesterday.",
+      "options": [
+        "received",
+        "had received",
+        "was receiving",
+        "have received"
+      ],
+      "correct": 0,
+      "points": 2
+    },
+    {
+      "position": 18,
+      "type": "mcq",
+      "section": "Part 2 · Choose the correct answer from a, b, c, or d  (2 marks each)",
+      "prompt": "You can't meet Taher because he ____ Cairo International Book Fair.",
+      "options": [
+        "has been to",
+        "has gone to",
+        "has gone",
+        "has been"
+      ],
+      "correct": 1,
+      "points": 2
+    },
+    {
+      "position": 19,
+      "type": "mcq",
+      "section": "Part 2 · Choose the correct answer from a, b, c, or d  (2 marks each)",
+      "prompt": "I miss you so much. I haven't seen you ____ ages!",
+      "options": [
+        "ago",
+        "since",
+        "while",
+        "for"
+      ],
+      "correct": 3,
+      "points": 2
+    },
+    {
+      "position": 20,
+      "type": "mcq",
+      "section": "Part 3 · Choose the correct Arabic translation from a, b, c, or d  (2 marks each)",
+      "prompt": "Some people prefer the simple and healthy life of the country where they can avoid the speed of city life.",
+      "options": [
+        "يفضل بعض الناس الحياة البسيطة والصحية للريف حيث يستطيعون تجنب سرعة حياة المدينة.",
+        "يفضل بعض الناس حياة الريف والبساطة والصحة حيث يستطيعون تجنب سرعة حياة المدينة.",
+        "يفضل بعض الناس الحياة البسيطة والصحية للريف حيث يتجنبون بسرعة إمكانية حياة المدينة.",
+        "تفضل الحياة البسيطة والصحية بعض الناس في الريف حيث يستطيعون تجنب سرعة حياة المدينة."
+      ],
+      "correct": 0,
+      "points": 2
+    },
+    {
+      "position": 21,
+      "type": "mcq",
+      "section": "Part 3 · Choose the correct Arabic translation from a, b, c, or d  (2 marks each)",
+      "prompt": "Trees give us shade and purify the air and the green colour makes us feel at ease.",
+      "options": [
+        "تقينا الأشجار الظل وتنقي الهواء كما أن اللون الأخضر يجعلنا نشعر بالراحة.",
+        "تعطينا الأشجار الظل وتنقي الهواء كما أن اللون الأخضر يجعلنا نشعر بالراحة.",
+        "تحمينا الأشجار من الظل وتنقي الهواء كما أن اللون الأخضر يجعلنا نشعر بالراحة.",
+        "تسقينا الأشجار في الظل وتنقي الهواء كما أن اللون الأخضر يجعلنا نشعر بالراحة."
+      ],
+      "correct": 1,
+      "points": 2
+    }
+  ]
+}
