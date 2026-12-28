@@ -1,0 +1,862 @@
+{
+ "slug": "second-secondary-u4",
+ "title": "Second Secondary · General Exercises",
+ "subtitle": "Unit 4 — General Exercises",
+ "durationMinutes": 90,
+ "maxAttempts": 1,
+ "windowDays": 5,
+ "questions": [
+  {
+   "position": 1,
+   "type": "mcq",
+   "section": "1. Vocabulary & Grammar",
+   "prompt": "The sudden change in the final exam schedule caused total ______ among students.",
+   "options": [
+    "excitement",
+    "confusion",
+    "sadness",
+    "patience"
+   ],
+   "correct": 1,
+   "points": 1,
+   "explain": "التغيير المفاجئ بيسبب confusion (ارتباك)."
+  },
+  {
+   "position": 2,
+   "type": "mcq",
+   "section": "1. Vocabulary & Grammar",
+   "prompt": "Following the expert’s financial ______ is the best way for young consumers to save money and avoid debt.",
+   "options": [
+    "recommendations",
+    "investments",
+    "expenditures",
+    "obligations"
+   ],
+   "correct": 0,
+   "points": 1,
+   "explain": "اتباع recommendations (توصيات) الخبير هو اللي بيساعد على التوفير."
+  },
+  {
+   "position": 3,
+   "type": "mcq",
+   "section": "1. Vocabulary & Grammar",
+   "prompt": "The manager praised the team members for their long-term ______ to the company.",
+   "options": [
+    "cruelty",
+    "jealousy",
+    "loyalty",
+    "curiosity"
+   ],
+   "correct": 2,
+   "points": 1,
+   "explain": "الإخلاص للشركة على المدى الطويل: loyalty."
+  },
+  {
+   "position": 4,
+   "type": "mcq",
+   "section": "1. Vocabulary & Grammar",
+   "prompt": "Good students have a strong ______ for studying in quiet places rather than noisy cafes.",
+   "options": [
+    "cleverness",
+    "preference",
+    "hatred",
+    "envy"
+   ],
+   "correct": 1,
+   "points": 1,
+   "explain": "a preference for يعني تفضيل لشيء."
+  },
+  {
+   "position": 5,
+   "type": "mcq",
+   "section": "1. Vocabulary & Grammar",
+   "prompt": "Constant notifications from social media applications completely destroy students’ ______ during study time.",
+   "options": [
+    "concentration",
+    "hesitation",
+    "distraction",
+    "celebration"
+   ],
+   "correct": 0,
+   "points": 1,
+   "explain": "الإشعارات بتدمر التركيز concentration."
+  },
+  {
+   "position": 6,
+   "type": "mcq",
+   "section": "1. Vocabulary & Grammar",
+   "prompt": "I received a/an ______ on my smartphone stating that the product I wanted was back in stock.",
+   "options": [
+    "invitation",
+    "notification",
+    "permission",
+    "explanation"
+   ],
+   "correct": 1,
+   "points": 1,
+   "explain": "الرسالة اللي بتوصل الموبايل اسمها notification."
+  },
+  {
+   "position": 7,
+   "type": "mcq",
+   "section": "1. Vocabulary & Grammar",
+   "prompt": "Before you make an online ______, you must read the customer reviews to ensure the product’s quality.",
+   "options": [
+    "advertisement",
+    "purchase",
+    "delivery",
+    "discount"
+   ],
+   "correct": 1,
+   "points": 1,
+   "explain": "make an online purchase يعني يشتري أونلاين."
+  },
+  {
+   "position": 8,
+   "type": "mcq",
+   "section": "1. Vocabulary & Grammar",
+   "prompt": "The countdown timer on the shopping website is a trick to create a false sense of ______.",
+   "options": [
+    "justice",
+    "wisdom",
+    "urgency",
+    "safety"
+   ],
+   "correct": 2,
+   "points": 1,
+   "explain": "العداد التنازلي بيعمل إحساس زائف بالاستعجال urgency."
+  },
+  {
+   "position": 9,
+   "type": "mcq",
+   "section": "1. Vocabulary & Grammar",
+   "prompt": "If you do not improve your consumer literacy, you will easily ______ misleading advertising tricks.",
+   "options": [
+    "look after",
+    "run out of",
+    "give up",
+    "fall for"
+   ],
+   "correct": 3,
+   "points": 1,
+   "explain": "fall for يعني ينخدع بالحيلة."
+  },
+  {
+   "position": 10,
+   "type": "mcq",
+   "section": "1. Vocabulary & Grammar",
+   "prompt": "Sara has cooked dinner. This means that ______.",
+   "options": [
+    "dinner is ready to eat",
+    "she has just started cooking",
+    "she cooks every Friday",
+    "dinner was ready yesterday"
+   ],
+   "correct": 0,
+   "points": 1,
+   "explain": "المضارع التام: طبخت، يبقى النتيجة إن العشا جاهز."
+  },
+  {
+   "position": 11,
+   "type": "mcq",
+   "section": "1. Vocabulary & Grammar",
+   "prompt": "They have been building the bridge for two years. This means that ______.",
+   "options": [
+    "the bridge was completed",
+    "they started building yesterday",
+    "they have never built bridges",
+    "the work has continued for two years"
+   ],
+   "correct": 3,
+   "points": 1,
+   "explain": "المضارع التام المستمر مع for يعني الشغل مستمر من سنتين."
+  },
+  {
+   "position": 12,
+   "type": "mcq",
+   "section": "1. Vocabulary & Grammar",
+   "prompt": "My brother has worked in another country ______ years to gain more experience.",
+   "options": [
+    "ago",
+    "for",
+    "when",
+    "since"
+   ],
+   "correct": 1,
+   "points": 1,
+   "explain": "for مع المدة، و since مع بداية الوقت."
+  },
+  {
+   "position": 13,
+   "type": "mcq",
+   "section": "1. Vocabulary & Grammar",
+   "prompt": "This is the first time I have ______ spoken in front of such a large audience.",
+   "options": [
+    "ever",
+    "never",
+    "lately",
+    "yet"
+   ],
+   "correct": 0,
+   "points": 1,
+   "explain": "This is the first time + مضارع تام، ومعاها ever."
+  },
+  {
+   "position": 14,
+   "type": "mcq",
+   "section": "1. Vocabulary & Grammar",
+   "prompt": "My father has ______ the bank to get some money. He will be back in half an hour.",
+   "options": [
+    "gone to",
+    "been to",
+    "been in",
+    "gone with"
+   ],
+   "correct": 0,
+   "points": 1,
+   "explain": "gone to يعني راح ولسه ما رجعش."
+  },
+  {
+   "position": 15,
+   "type": "mcq",
+   "section": "1. Vocabulary & Grammar",
+   "prompt": "My grandfather ______ back pain since he started working long hours in the garden.",
+   "options": [
+    "had had",
+    "had",
+    "has been having",
+    "has had"
+   ],
+   "correct": 3,
+   "points": 1,
+   "explain": "have هنا بمعنى يعاني (حالة)، فمنستخدمش المستمر في السؤال ده: has had."
+  },
+  {
+   "position": 16,
+   "type": "mcq",
+   "section": "1. Vocabulary & Grammar",
+   "prompt": "Nothing similar ______ to our team before, and everyone was surprised by the result.",
+   "options": [
+    "has ever happened",
+    "has never happened",
+    "has ever been happened",
+    "happens"
+   ],
+   "correct": 0,
+   "points": 1,
+   "explain": "Nothing منفية بنفسها، فبنستخدم ever مش never."
+  },
+  {
+   "position": 17,
+   "type": "mcq",
+   "section": "1. Vocabulary & Grammar",
+   "prompt": "She ______ to her friend for over an hour, which is why she didn’t finish her homework.",
+   "options": [
+    "has talked",
+    "talked",
+    "is talking",
+    "has been talking"
+   ],
+   "correct": 3,
+   "points": 1,
+   "explain": "مدة طويلة مع نتيجة دلوقتي: has been talking."
+  },
+  {
+   "position": 18,
+   "type": "mcq",
+   "section": "1. Vocabulary & Grammar",
+   "prompt": "He ______ the entire kitchen carefully, and now everything shines beautifully.",
+   "options": [
+    "had been cleaning",
+    "had cleaned",
+    "has cleaned",
+    "has been cleaning"
+   ],
+   "correct": 2,
+   "points": 1,
+   "explain": "النتيجة الظاهرة (المطبخ بيلمع) معناها إن الفعل اكتمل: has cleaned."
+  },
+  {
+   "position": 19,
+   "type": "mcq",
+   "section": "1. Vocabulary & Grammar",
+   "prompt": "Which of the following is punctuated correctly to show a cause-and-effect relationship?",
+   "options": [
+    "As a result of constant digital notifications. Teenagers lose their academic concentration.",
+    "As a result of constant digital notifications, teenagers lose their academic concentration?",
+    "As a result of constant digital notifications, teenagers lose their academic concentration.",
+    "As a result of constant digital notifications teenagers lose their academic concentration."
+   ],
+   "correct": 2,
+   "points": 1,
+   "explain": "بعد عبارة As a result of بنحط فاصلة، وفي آخر الجملة الخبرية نقطة."
+  },
+  {
+   "position": 20,
+   "type": "mcq",
+   "section": "1. Vocabulary & Grammar",
+   "prompt": "Identify the function in an opinion article: “Of course, some people argue that online shopping websites save time and effort during busy weeks. However, the risk of falling for misleading advertisements and impulse spending heavily outweighs this minor benefit.”",
+   "options": [
+    "It is a concession because it mentions an opposing view and then weakens it.",
+    "It is a strong introduction that presents the general topic for the first time.",
+    "It is a catchy headline because it clearly shows the writer’s final decision.",
+    "It is a final conclusion because it gives a five-star rating and a personal recommendation."
+   ],
+   "correct": 0,
+   "points": 1,
+   "explain": "ذكر رأي معارض وبعدين إضعافه اسمه concession."
+  },
+  {
+   "position": 21,
+   "type": "essay",
+   "section": "2. Reading (1)",
+   "prompt": "What conclusion do studies concerning appetite show?",
+   "minWords": 15,
+   "points": 1,
+   "auto": true,
+   "passage": "For many years, people believed that being overweight was a sign of good health and prosperity. Today, however, most doctors and health experts disagree with this idea. Obesity is now considered a major health concern because it increases the risk of several serious diseases, including heart disease, diabetes, and high blood pressure. As a result, many people are trying to lose weight and maintain a healthy lifestyle. Researchers have conducted numerous studies to understand why some people gain excessive weight and what factors influence appetite.\n\nRecent studies have shown that appetite is controlled by both emotional and biochemical factors. Emotional factors include feelings such as stress, anxiety, sadness, and boredom. For example, researchers found that many people tend to eat more when they are under stress. Further experiments involving both humans and animals revealed an interesting fact: it is not necessarily the food itself that reduces tension, but rather the act of chewing. This suggests that eating can provide psychological comfort during difficult situations.\n\nScientists have also discovered important differences between obese people and those of average weight. In one experiment, participants were blindfolded and asked to taste different foods. The results showed that obese people generally have a stronger sense of taste and a greater desire for rich and flavorful foods. When they are not given enough variety or intensity of flavors, they often continue eating in an attempt to satisfy their cravings. Another study found that when overweight people looked at pictures of food, the level of insulin in their blood increased. Insulin is a chemical that is closely linked to appetite and hunger. Interestingly, this reaction was not observed in people of average weight.\n\nHealth experts recommend exercise as an essential part of any weight-loss program. However, they emphasize that moderate physical activity is often more effective than extremely demanding exercise routines. Simple activities such as climbing stairs, walking regularly, or cycling short distances can be maintained for long periods. In contrast, strenuous activities like long-distance jogging may be difficult to continue and can even increase appetite. Therefore, a balanced diet, regular exercise, and understanding the causes of overeating are key steps toward achieving and maintaining a healthy weight.",
+   "model": "Appetite is controlled by both emotional and biochemical factors.",
+   "explain": "الفقرة التانية: الشهية بتتحكم فيها عوامل عاطفية وكيميائية.",
+   "kw": [
+    "appetite|hunger|eating",
+    "emotion|feeling|psycholog|stress",
+    "biochem|chemical|insulin|bio"
+   ]
+  },
+  {
+   "position": 22,
+   "type": "essay",
+   "section": "2. Reading (1)",
+   "prompt": "Compare and contrast the way obese people and thin people react when shown a picture of food.",
+   "minWords": 15,
+   "points": 1,
+   "auto": true,
+   "passage": "For many years, people believed that being overweight was a sign of good health and prosperity. Today, however, most doctors and health experts disagree with this idea. Obesity is now considered a major health concern because it increases the risk of several serious diseases, including heart disease, diabetes, and high blood pressure. As a result, many people are trying to lose weight and maintain a healthy lifestyle. Researchers have conducted numerous studies to understand why some people gain excessive weight and what factors influence appetite.\n\nRecent studies have shown that appetite is controlled by both emotional and biochemical factors. Emotional factors include feelings such as stress, anxiety, sadness, and boredom. For example, researchers found that many people tend to eat more when they are under stress. Further experiments involving both humans and animals revealed an interesting fact: it is not necessarily the food itself that reduces tension, but rather the act of chewing. This suggests that eating can provide psychological comfort during difficult situations.\n\nScientists have also discovered important differences between obese people and those of average weight. In one experiment, participants were blindfolded and asked to taste different foods. The results showed that obese people generally have a stronger sense of taste and a greater desire for rich and flavorful foods. When they are not given enough variety or intensity of flavors, they often continue eating in an attempt to satisfy their cravings. Another study found that when overweight people looked at pictures of food, the level of insulin in their blood increased. Insulin is a chemical that is closely linked to appetite and hunger. Interestingly, this reaction was not observed in people of average weight.\n\nHealth experts recommend exercise as an essential part of any weight-loss program. However, they emphasize that moderate physical activity is often more effective than extremely demanding exercise routines. Simple activities such as climbing stairs, walking regularly, or cycling short distances can be maintained for long periods. In contrast, strenuous activities like long-distance jogging may be difficult to continue and can even increase appetite. Therefore, a balanced diet, regular exercise, and understanding the causes of overeating are key steps toward achieving and maintaining a healthy weight.",
+   "model": "Obese people’s blood insulin level rises when they look at pictures of food, but this reaction is not observed in people of average weight.",
+   "explain": "الفقرة التالتة: الأنسولين زاد عند زائدي الوزن بس.",
+   "kw": [
+    "obese|overweight|fat",
+    "insulin",
+    "increas|rise|rose|higher|more",
+    "thin|average|normal",
+    "not|no|don't|didn't"
+   ]
+  },
+  {
+   "position": 23,
+   "type": "essay",
+   "section": "2. Reading (1)",
+   "prompt": "Explain why people feel relieved when eating in times of tension.",
+   "minWords": 15,
+   "points": 1,
+   "auto": true,
+   "passage": "For many years, people believed that being overweight was a sign of good health and prosperity. Today, however, most doctors and health experts disagree with this idea. Obesity is now considered a major health concern because it increases the risk of several serious diseases, including heart disease, diabetes, and high blood pressure. As a result, many people are trying to lose weight and maintain a healthy lifestyle. Researchers have conducted numerous studies to understand why some people gain excessive weight and what factors influence appetite.\n\nRecent studies have shown that appetite is controlled by both emotional and biochemical factors. Emotional factors include feelings such as stress, anxiety, sadness, and boredom. For example, researchers found that many people tend to eat more when they are under stress. Further experiments involving both humans and animals revealed an interesting fact: it is not necessarily the food itself that reduces tension, but rather the act of chewing. This suggests that eating can provide psychological comfort during difficult situations.\n\nScientists have also discovered important differences between obese people and those of average weight. In one experiment, participants were blindfolded and asked to taste different foods. The results showed that obese people generally have a stronger sense of taste and a greater desire for rich and flavorful foods. When they are not given enough variety or intensity of flavors, they often continue eating in an attempt to satisfy their cravings. Another study found that when overweight people looked at pictures of food, the level of insulin in their blood increased. Insulin is a chemical that is closely linked to appetite and hunger. Interestingly, this reaction was not observed in people of average weight.\n\nHealth experts recommend exercise as an essential part of any weight-loss program. However, they emphasize that moderate physical activity is often more effective than extremely demanding exercise routines. Simple activities such as climbing stairs, walking regularly, or cycling short distances can be maintained for long periods. In contrast, strenuous activities like long-distance jogging may be difficult to continue and can even increase appetite. Therefore, a balanced diet, regular exercise, and understanding the causes of overeating are key steps toward achieving and maintaining a healthy weight.",
+   "model": "Because the act of chewing, not necessarily the food itself, reduces tension and gives psychological comfort.",
+   "explain": "الفقرة التانية: المضغ نفسه هو اللي بيقلل التوتر.",
+   "kw": [
+    "chew",
+    "reduc|less|relie|release|decrease",
+    "tension|stress",
+    "comfort|food itself|relax|calm"
+   ]
+  },
+  {
+   "position": 24,
+   "type": "essay",
+   "section": "2. Reading (1)",
+   "prompt": "What if the insulin increases in the blood?",
+   "minWords": 15,
+   "points": 1,
+   "auto": true,
+   "passage": "For many years, people believed that being overweight was a sign of good health and prosperity. Today, however, most doctors and health experts disagree with this idea. Obesity is now considered a major health concern because it increases the risk of several serious diseases, including heart disease, diabetes, and high blood pressure. As a result, many people are trying to lose weight and maintain a healthy lifestyle. Researchers have conducted numerous studies to understand why some people gain excessive weight and what factors influence appetite.\n\nRecent studies have shown that appetite is controlled by both emotional and biochemical factors. Emotional factors include feelings such as stress, anxiety, sadness, and boredom. For example, researchers found that many people tend to eat more when they are under stress. Further experiments involving both humans and animals revealed an interesting fact: it is not necessarily the food itself that reduces tension, but rather the act of chewing. This suggests that eating can provide psychological comfort during difficult situations.\n\nScientists have also discovered important differences between obese people and those of average weight. In one experiment, participants were blindfolded and asked to taste different foods. The results showed that obese people generally have a stronger sense of taste and a greater desire for rich and flavorful foods. When they are not given enough variety or intensity of flavors, they often continue eating in an attempt to satisfy their cravings. Another study found that when overweight people looked at pictures of food, the level of insulin in their blood increased. Insulin is a chemical that is closely linked to appetite and hunger. Interestingly, this reaction was not observed in people of average weight.\n\nHealth experts recommend exercise as an essential part of any weight-loss program. However, they emphasize that moderate physical activity is often more effective than extremely demanding exercise routines. Simple activities such as climbing stairs, walking regularly, or cycling short distances can be maintained for long periods. In contrast, strenuous activities like long-distance jogging may be difficult to continue and can even increase appetite. Therefore, a balanced diet, regular exercise, and understanding the causes of overeating are key steps toward achieving and maintaining a healthy weight.",
+   "model": "Insulin is closely linked to appetite and hunger, so a higher level is likely to make a person feel hungrier.",
+   "explain": "الأنسولين مرتبط بالشهية والجوع.",
+   "kw": [
+    "appetite|hunger|hungr",
+    "increas|higher|more|eat",
+    "insulin|linked"
+   ]
+  },
+  {
+   "position": 25,
+   "type": "essay",
+   "section": "2. Reading (1)",
+   "prompt": "State whether stress-eating is driven by a nutritional need or a psychological one. Justify your answer with specific evidence from the text regarding the act of eating.",
+   "minWords": 15,
+   "points": 1,
+   "auto": true,
+   "passage": "For many years, people believed that being overweight was a sign of good health and prosperity. Today, however, most doctors and health experts disagree with this idea. Obesity is now considered a major health concern because it increases the risk of several serious diseases, including heart disease, diabetes, and high blood pressure. As a result, many people are trying to lose weight and maintain a healthy lifestyle. Researchers have conducted numerous studies to understand why some people gain excessive weight and what factors influence appetite.\n\nRecent studies have shown that appetite is controlled by both emotional and biochemical factors. Emotional factors include feelings such as stress, anxiety, sadness, and boredom. For example, researchers found that many people tend to eat more when they are under stress. Further experiments involving both humans and animals revealed an interesting fact: it is not necessarily the food itself that reduces tension, but rather the act of chewing. This suggests that eating can provide psychological comfort during difficult situations.\n\nScientists have also discovered important differences between obese people and those of average weight. In one experiment, participants were blindfolded and asked to taste different foods. The results showed that obese people generally have a stronger sense of taste and a greater desire for rich and flavorful foods. When they are not given enough variety or intensity of flavors, they often continue eating in an attempt to satisfy their cravings. Another study found that when overweight people looked at pictures of food, the level of insulin in their blood increased. Insulin is a chemical that is closely linked to appetite and hunger. Interestingly, this reaction was not observed in people of average weight.\n\nHealth experts recommend exercise as an essential part of any weight-loss program. However, they emphasize that moderate physical activity is often more effective than extremely demanding exercise routines. Simple activities such as climbing stairs, walking regularly, or cycling short distances can be maintained for long periods. In contrast, strenuous activities like long-distance jogging may be difficult to continue and can even increase appetite. Therefore, a balanced diet, regular exercise, and understanding the causes of overeating are key steps toward achieving and maintaining a healthy weight.",
+   "model": "It is a psychological need: the text says it is not necessarily the food itself that reduces tension, but the act of chewing.",
+   "explain": "النص قال إن مش الأكل نفسه اللي بيهدي، يبقى الاحتياج نفسي.",
+   "kw": [
+    "psycholog|emotion|mental",
+    "chew",
+    "tension|stress|comfort",
+    "not|rather"
+   ]
+  },
+  {
+   "position": 26,
+   "type": "essay",
+   "section": "2. Reading (1)",
+   "prompt": "Can simply looking at an image of a meal physically trigger hunger in any individual? Provide a clear reason and text-based evidence to justify your response.",
+   "minWords": 15,
+   "points": 1,
+   "auto": true,
+   "passage": "For many years, people believed that being overweight was a sign of good health and prosperity. Today, however, most doctors and health experts disagree with this idea. Obesity is now considered a major health concern because it increases the risk of several serious diseases, including heart disease, diabetes, and high blood pressure. As a result, many people are trying to lose weight and maintain a healthy lifestyle. Researchers have conducted numerous studies to understand why some people gain excessive weight and what factors influence appetite.\n\nRecent studies have shown that appetite is controlled by both emotional and biochemical factors. Emotional factors include feelings such as stress, anxiety, sadness, and boredom. For example, researchers found that many people tend to eat more when they are under stress. Further experiments involving both humans and animals revealed an interesting fact: it is not necessarily the food itself that reduces tension, but rather the act of chewing. This suggests that eating can provide psychological comfort during difficult situations.\n\nScientists have also discovered important differences between obese people and those of average weight. In one experiment, participants were blindfolded and asked to taste different foods. The results showed that obese people generally have a stronger sense of taste and a greater desire for rich and flavorful foods. When they are not given enough variety or intensity of flavors, they often continue eating in an attempt to satisfy their cravings. Another study found that when overweight people looked at pictures of food, the level of insulin in their blood increased. Insulin is a chemical that is closely linked to appetite and hunger. Interestingly, this reaction was not observed in people of average weight.\n\nHealth experts recommend exercise as an essential part of any weight-loss program. However, they emphasize that moderate physical activity is often more effective than extremely demanding exercise routines. Simple activities such as climbing stairs, walking regularly, or cycling short distances can be maintained for long periods. In contrast, strenuous activities like long-distance jogging may be difficult to continue and can even increase appetite. Therefore, a balanced diet, regular exercise, and understanding the causes of overeating are key steps toward achieving and maintaining a healthy weight.",
+   "model": "No. The insulin reaction was seen in overweight people but was not observed in people of average weight.",
+   "explain": "التأثير ما ظهرش عند متوسطي الوزن.",
+   "kw": [
+    "no|not",
+    "overweight|obese|fat",
+    "average|normal|thin|everyone|all people",
+    "insulin|reaction|observed"
+   ]
+  },
+  {
+   "position": 27,
+   "type": "mcq",
+   "section": "2. Reading (1)",
+   "prompt": "What is the main purpose of the passage?",
+   "options": [
+    "To discuss the health problems caused by being overweight.",
+    "To recommend a weight-loss program for the obese.",
+    "To help overweight people overcome their eating problem.",
+    "To present research into the factors causing obesity."
+   ],
+   "correct": 3,
+   "passage": "For many years, people believed that being overweight was a sign of good health and prosperity. Today, however, most doctors and health experts disagree with this idea. Obesity is now considered a major health concern because it increases the risk of several serious diseases, including heart disease, diabetes, and high blood pressure. As a result, many people are trying to lose weight and maintain a healthy lifestyle. Researchers have conducted numerous studies to understand why some people gain excessive weight and what factors influence appetite.\n\nRecent studies have shown that appetite is controlled by both emotional and biochemical factors. Emotional factors include feelings such as stress, anxiety, sadness, and boredom. For example, researchers found that many people tend to eat more when they are under stress. Further experiments involving both humans and animals revealed an interesting fact: it is not necessarily the food itself that reduces tension, but rather the act of chewing. This suggests that eating can provide psychological comfort during difficult situations.\n\nScientists have also discovered important differences between obese people and those of average weight. In one experiment, participants were blindfolded and asked to taste different foods. The results showed that obese people generally have a stronger sense of taste and a greater desire for rich and flavorful foods. When they are not given enough variety or intensity of flavors, they often continue eating in an attempt to satisfy their cravings. Another study found that when overweight people looked at pictures of food, the level of insulin in their blood increased. Insulin is a chemical that is closely linked to appetite and hunger. Interestingly, this reaction was not observed in people of average weight.\n\nHealth experts recommend exercise as an essential part of any weight-loss program. However, they emphasize that moderate physical activity is often more effective than extremely demanding exercise routines. Simple activities such as climbing stairs, walking regularly, or cycling short distances can be maintained for long periods. In contrast, strenuous activities like long-distance jogging may be difficult to continue and can even increase appetite. Therefore, a balanced diet, regular exercise, and understanding the causes of overeating are key steps toward achieving and maintaining a healthy weight.",
+   "points": 1,
+   "explain": "القطعة بتعرض أبحاث عن العوامل المسببة للسمنة."
+  },
+  {
+   "position": 28,
+   "type": "mcq",
+   "section": "2. Reading (1)",
+   "prompt": "The writer mentions people’s eating habits during times of stress to show that ______.",
+   "options": [
+    "overweight people are tense",
+    "thin people don’t eat when under stress",
+    "a large percentage of people deal with stress by eating",
+    "half of the population isn’t overweight"
+   ],
+   "correct": 2,
+   "passage": "For many years, people believed that being overweight was a sign of good health and prosperity. Today, however, most doctors and health experts disagree with this idea. Obesity is now considered a major health concern because it increases the risk of several serious diseases, including heart disease, diabetes, and high blood pressure. As a result, many people are trying to lose weight and maintain a healthy lifestyle. Researchers have conducted numerous studies to understand why some people gain excessive weight and what factors influence appetite.\n\nRecent studies have shown that appetite is controlled by both emotional and biochemical factors. Emotional factors include feelings such as stress, anxiety, sadness, and boredom. For example, researchers found that many people tend to eat more when they are under stress. Further experiments involving both humans and animals revealed an interesting fact: it is not necessarily the food itself that reduces tension, but rather the act of chewing. This suggests that eating can provide psychological comfort during difficult situations.\n\nScientists have also discovered important differences between obese people and those of average weight. In one experiment, participants were blindfolded and asked to taste different foods. The results showed that obese people generally have a stronger sense of taste and a greater desire for rich and flavorful foods. When they are not given enough variety or intensity of flavors, they often continue eating in an attempt to satisfy their cravings. Another study found that when overweight people looked at pictures of food, the level of insulin in their blood increased. Insulin is a chemical that is closely linked to appetite and hunger. Interestingly, this reaction was not observed in people of average weight.\n\nHealth experts recommend exercise as an essential part of any weight-loss program. However, they emphasize that moderate physical activity is often more effective than extremely demanding exercise routines. Simple activities such as climbing stairs, walking regularly, or cycling short distances can be maintained for long periods. In contrast, strenuous activities like long-distance jogging may be difficult to continue and can even increase appetite. Therefore, a balanced diet, regular exercise, and understanding the causes of overeating are key steps toward achieving and maintaining a healthy weight.",
+   "points": 1,
+   "explain": "المثال بيوضح إن ناس كتير بتتعامل مع التوتر بالأكل."
+  },
+  {
+   "position": 29,
+   "type": "mcq",
+   "section": "2. Reading (1)",
+   "prompt": "The word “cravings” in paragraph three is closest in meaning to ______.",
+   "options": [
+    "daily activities",
+    "healthy habits",
+    "physical efforts",
+    "strong desires"
+   ],
+   "correct": 3,
+   "passage": "For many years, people believed that being overweight was a sign of good health and prosperity. Today, however, most doctors and health experts disagree with this idea. Obesity is now considered a major health concern because it increases the risk of several serious diseases, including heart disease, diabetes, and high blood pressure. As a result, many people are trying to lose weight and maintain a healthy lifestyle. Researchers have conducted numerous studies to understand why some people gain excessive weight and what factors influence appetite.\n\nRecent studies have shown that appetite is controlled by both emotional and biochemical factors. Emotional factors include feelings such as stress, anxiety, sadness, and boredom. For example, researchers found that many people tend to eat more when they are under stress. Further experiments involving both humans and animals revealed an interesting fact: it is not necessarily the food itself that reduces tension, but rather the act of chewing. This suggests that eating can provide psychological comfort during difficult situations.\n\nScientists have also discovered important differences between obese people and those of average weight. In one experiment, participants were blindfolded and asked to taste different foods. The results showed that obese people generally have a stronger sense of taste and a greater desire for rich and flavorful foods. When they are not given enough variety or intensity of flavors, they often continue eating in an attempt to satisfy their cravings. Another study found that when overweight people looked at pictures of food, the level of insulin in their blood increased. Insulin is a chemical that is closely linked to appetite and hunger. Interestingly, this reaction was not observed in people of average weight.\n\nHealth experts recommend exercise as an essential part of any weight-loss program. However, they emphasize that moderate physical activity is often more effective than extremely demanding exercise routines. Simple activities such as climbing stairs, walking regularly, or cycling short distances can be maintained for long periods. In contrast, strenuous activities like long-distance jogging may be difficult to continue and can even increase appetite. Therefore, a balanced diet, regular exercise, and understanding the causes of overeating are key steps toward achieving and maintaining a healthy weight.",
+   "points": 1,
+   "explain": "cravings يعني رغبات شديدة."
+  },
+  {
+   "position": 30,
+   "type": "mcq",
+   "section": "2. Reading (1)",
+   "prompt": "Which of the following best summarizes paragraph THREE?",
+   "options": [
+    "Obese people respond differently to food because they prefer stronger flavors and show higher insulin levels.",
+    "Average-weight people react strongly to food because they enjoy richer flavors and produce more insulin.",
+    "Blindfolded people respond differently to food because they cannot recognize flavors or control appetite.",
+    "Many people react similarly to food because they share the same tastes and insulin responses."
+   ],
+   "correct": 0,
+   "passage": "For many years, people believed that being overweight was a sign of good health and prosperity. Today, however, most doctors and health experts disagree with this idea. Obesity is now considered a major health concern because it increases the risk of several serious diseases, including heart disease, diabetes, and high blood pressure. As a result, many people are trying to lose weight and maintain a healthy lifestyle. Researchers have conducted numerous studies to understand why some people gain excessive weight and what factors influence appetite.\n\nRecent studies have shown that appetite is controlled by both emotional and biochemical factors. Emotional factors include feelings such as stress, anxiety, sadness, and boredom. For example, researchers found that many people tend to eat more when they are under stress. Further experiments involving both humans and animals revealed an interesting fact: it is not necessarily the food itself that reduces tension, but rather the act of chewing. This suggests that eating can provide psychological comfort during difficult situations.\n\nScientists have also discovered important differences between obese people and those of average weight. In one experiment, participants were blindfolded and asked to taste different foods. The results showed that obese people generally have a stronger sense of taste and a greater desire for rich and flavorful foods. When they are not given enough variety or intensity of flavors, they often continue eating in an attempt to satisfy their cravings. Another study found that when overweight people looked at pictures of food, the level of insulin in their blood increased. Insulin is a chemical that is closely linked to appetite and hunger. Interestingly, this reaction was not observed in people of average weight.\n\nHealth experts recommend exercise as an essential part of any weight-loss program. However, they emphasize that moderate physical activity is often more effective than extremely demanding exercise routines. Simple activities such as climbing stairs, walking regularly, or cycling short distances can be maintained for long periods. In contrast, strenuous activities like long-distance jogging may be difficult to continue and can even increase appetite. Therefore, a balanced diet, regular exercise, and understanding the causes of overeating are key steps toward achieving and maintaining a healthy weight.",
+   "points": 1,
+   "explain": "الفقرة عن اختلاف استجابة البدناء للطعام: النكهات والأنسولين."
+  },
+  {
+   "position": 31,
+   "type": "essay",
+   "section": "3. Reading (2)",
+   "prompt": "Why do you think some students find the move to university frightening?",
+   "minWords": 15,
+   "points": 1,
+   "auto": true,
+   "passage": "The transition from secondary school to university is one of the biggest changes in a young person’s life. Students suddenly find themselves in a completely different environment where they must take responsibility for their own learning, decisions, and daily routines. While some students feel nervous and uncertain about this new stage, others see it as an exciting opportunity to become more independent and explore new experiences.\n\nOne of the most noticeable differences between school and university is the level of freedom students enjoy. After spending many years wearing school uniforms and following strict rules, many students are delighted to have more control over their lives. The writer of this passage, for example, was thrilled to get rid of the school uniform and enjoy a more relaxed lifestyle. Although universities still have rules, they are generally fewer and less restrictive than those in schools. Students are expected to attend tutorials, complete assignments, and meet academic requirements, but they are often free to decide how they manage their time.\n\nAt university, learning is also very different. Lecturers do not closely monitor students or remind them to complete their work. Instead, they provide information, guidance, and academic knowledge that students are expected to understand and study independently. In many cases, attending lectures is not compulsory, which means students must be disciplined enough to keep up with their studies. Unfortunately, some students misuse this freedom and fall behind in their coursework. As a result, they may become discouraged and eventually drop out of university altogether.\n\nFor this reason, self-control and determination are essential qualities for university students. Finding the right balance between freedom and responsibility can be difficult, especially during the first year. However, students who successfully adapt to university life often gain valuable life skills. They learn how to organize their time, solve problems independently, and take responsibility for their future. These experiences help them become more confident and prepared for adult life.\n\nIn conclusion, university life offers both freedom and challenges. Success at university requires motivation, independence, and a strong commitment to learning. Although the journey may not always be easy, the rewards are often worth the effort, as students develop both academically and personally.",
+   "model": "Because it is a completely different environment where they must take responsibility for their own learning, decisions and routines.",
+   "explain": "الفقرة الأولى: بيئة جديدة ومسؤولية كاملة.",
+   "kw": [
+    "different|new|change",
+    "environment|place|life|stage",
+    "responsib|alone|themselves|independen",
+    "learn|decision|routine|study"
+   ]
+  },
+  {
+   "position": 32,
+   "type": "essay",
+   "section": "3. Reading (2)",
+   "prompt": "What are the main differences between school life and university life?",
+   "minWords": 15,
+   "points": 1,
+   "auto": true,
+   "passage": "The transition from secondary school to university is one of the biggest changes in a young person’s life. Students suddenly find themselves in a completely different environment where they must take responsibility for their own learning, decisions, and daily routines. While some students feel nervous and uncertain about this new stage, others see it as an exciting opportunity to become more independent and explore new experiences.\n\nOne of the most noticeable differences between school and university is the level of freedom students enjoy. After spending many years wearing school uniforms and following strict rules, many students are delighted to have more control over their lives. The writer of this passage, for example, was thrilled to get rid of the school uniform and enjoy a more relaxed lifestyle. Although universities still have rules, they are generally fewer and less restrictive than those in schools. Students are expected to attend tutorials, complete assignments, and meet academic requirements, but they are often free to decide how they manage their time.\n\nAt university, learning is also very different. Lecturers do not closely monitor students or remind them to complete their work. Instead, they provide information, guidance, and academic knowledge that students are expected to understand and study independently. In many cases, attending lectures is not compulsory, which means students must be disciplined enough to keep up with their studies. Unfortunately, some students misuse this freedom and fall behind in their coursework. As a result, they may become discouraged and eventually drop out of university altogether.\n\nFor this reason, self-control and determination are essential qualities for university students. Finding the right balance between freedom and responsibility can be difficult, especially during the first year. However, students who successfully adapt to university life often gain valuable life skills. They learn how to organize their time, solve problems independently, and take responsibility for their future. These experiences help them become more confident and prepared for adult life.\n\nIn conclusion, university life offers both freedom and challenges. Success at university requires motivation, independence, and a strong commitment to learning. Although the journey may not always be easy, the rewards are often worth the effort, as students develop both academically and personally.",
+   "model": "University has more freedom and fewer rules, no uniform, less monitoring, and requires independent study.",
+   "explain": "الفقرتين التانية والتالتة: حرية أكتر ومتابعة أقل.",
+   "kw": [
+    "freedom|free",
+    "rule|uniform|restrict|strict",
+    "lecturer|teacher|monitor|remind",
+    "independen|themselves|own"
+   ]
+  },
+  {
+   "position": 33,
+   "type": "essay",
+   "section": "3. Reading (2)",
+   "prompt": "In your opinion, should attending lectures be compulsory? Why?",
+   "minWords": 15,
+   "points": 1,
+   "auto": true,
+   "passage": "The transition from secondary school to university is one of the biggest changes in a young person’s life. Students suddenly find themselves in a completely different environment where they must take responsibility for their own learning, decisions, and daily routines. While some students feel nervous and uncertain about this new stage, others see it as an exciting opportunity to become more independent and explore new experiences.\n\nOne of the most noticeable differences between school and university is the level of freedom students enjoy. After spending many years wearing school uniforms and following strict rules, many students are delighted to have more control over their lives. The writer of this passage, for example, was thrilled to get rid of the school uniform and enjoy a more relaxed lifestyle. Although universities still have rules, they are generally fewer and less restrictive than those in schools. Students are expected to attend tutorials, complete assignments, and meet academic requirements, but they are often free to decide how they manage their time.\n\nAt university, learning is also very different. Lecturers do not closely monitor students or remind them to complete their work. Instead, they provide information, guidance, and academic knowledge that students are expected to understand and study independently. In many cases, attending lectures is not compulsory, which means students must be disciplined enough to keep up with their studies. Unfortunately, some students misuse this freedom and fall behind in their coursework. As a result, they may become discouraged and eventually drop out of university altogether.\n\nFor this reason, self-control and determination are essential qualities for university students. Finding the right balance between freedom and responsibility can be difficult, especially during the first year. However, students who successfully adapt to university life often gain valuable life skills. They learn how to organize their time, solve problems independently, and take responsibility for their future. These experiences help them become more confident and prepared for adult life.\n\nIn conclusion, university life offers both freedom and challenges. Success at university requires motivation, independence, and a strong commitment to learning. Although the journey may not always be easy, the rewards are often worth the effort, as students develop both academically and personally.",
+   "model": "Any supported opinion, e.g. yes, because it stops students falling behind; or no, because students should learn self-discipline.",
+   "explain": "أي رأي مقبول طالما معاه سبب.",
+   "kw": [
+    "yes|no|i think|in my opinion|should",
+    "because|so|as ",
+    "student|they",
+    "disciplin|behind|fail|responsib|learn|attend|study"
+   ]
+  },
+  {
+   "position": 34,
+   "type": "essay",
+   "section": "3. Reading (2)",
+   "prompt": "Do you think freedom helps students succeed or fail? Why?",
+   "minWords": 15,
+   "points": 1,
+   "auto": true,
+   "passage": "The transition from secondary school to university is one of the biggest changes in a young person’s life. Students suddenly find themselves in a completely different environment where they must take responsibility for their own learning, decisions, and daily routines. While some students feel nervous and uncertain about this new stage, others see it as an exciting opportunity to become more independent and explore new experiences.\n\nOne of the most noticeable differences between school and university is the level of freedom students enjoy. After spending many years wearing school uniforms and following strict rules, many students are delighted to have more control over their lives. The writer of this passage, for example, was thrilled to get rid of the school uniform and enjoy a more relaxed lifestyle. Although universities still have rules, they are generally fewer and less restrictive than those in schools. Students are expected to attend tutorials, complete assignments, and meet academic requirements, but they are often free to decide how they manage their time.\n\nAt university, learning is also very different. Lecturers do not closely monitor students or remind them to complete their work. Instead, they provide information, guidance, and academic knowledge that students are expected to understand and study independently. In many cases, attending lectures is not compulsory, which means students must be disciplined enough to keep up with their studies. Unfortunately, some students misuse this freedom and fall behind in their coursework. As a result, they may become discouraged and eventually drop out of university altogether.\n\nFor this reason, self-control and determination are essential qualities for university students. Finding the right balance between freedom and responsibility can be difficult, especially during the first year. However, students who successfully adapt to university life often gain valuable life skills. They learn how to organize their time, solve problems independently, and take responsibility for their future. These experiences help them become more confident and prepared for adult life.\n\nIn conclusion, university life offers both freedom and challenges. Success at university requires motivation, independence, and a strong commitment to learning. Although the journey may not always be easy, the rewards are often worth the effort, as students develop both academically and personally.",
+   "model": "Any supported opinion, e.g. it helps disciplined students become independent but can make careless students fall behind.",
+   "explain": "أي رأي مقبول طالما معاه سبب.",
+   "kw": [
+    "freedom|free|succe|fail",
+    "because|so|if|but",
+    "student|they",
+    "disciplin|independen|responsib|behind|control|manage"
+   ]
+  },
+  {
+   "position": 35,
+   "type": "essay",
+   "section": "3. Reading (2)",
+   "prompt": "Is having more freedom at university always good for everyone? Explain why some students succeed with it while others fail, using facts from paragraph two.",
+   "minWords": 15,
+   "points": 1,
+   "auto": true,
+   "passage": "The transition from secondary school to university is one of the biggest changes in a young person’s life. Students suddenly find themselves in a completely different environment where they must take responsibility for their own learning, decisions, and daily routines. While some students feel nervous and uncertain about this new stage, others see it as an exciting opportunity to become more independent and explore new experiences.\n\nOne of the most noticeable differences between school and university is the level of freedom students enjoy. After spending many years wearing school uniforms and following strict rules, many students are delighted to have more control over their lives. The writer of this passage, for example, was thrilled to get rid of the school uniform and enjoy a more relaxed lifestyle. Although universities still have rules, they are generally fewer and less restrictive than those in schools. Students are expected to attend tutorials, complete assignments, and meet academic requirements, but they are often free to decide how they manage their time.\n\nAt university, learning is also very different. Lecturers do not closely monitor students or remind them to complete their work. Instead, they provide information, guidance, and academic knowledge that students are expected to understand and study independently. In many cases, attending lectures is not compulsory, which means students must be disciplined enough to keep up with their studies. Unfortunately, some students misuse this freedom and fall behind in their coursework. As a result, they may become discouraged and eventually drop out of university altogether.\n\nFor this reason, self-control and determination are essential qualities for university students. Finding the right balance between freedom and responsibility can be difficult, especially during the first year. However, students who successfully adapt to university life often gain valuable life skills. They learn how to organize their time, solve problems independently, and take responsibility for their future. These experiences help them become more confident and prepared for adult life.\n\nIn conclusion, university life offers both freedom and challenges. Success at university requires motivation, independence, and a strong commitment to learning. Although the journey may not always be easy, the rewards are often worth the effort, as students develop both academically and personally.",
+   "model": "No. Lecturers do not monitor students; disciplined ones keep up, while those who misuse the freedom fall behind and may drop out.",
+   "explain": "الفقرة التالتة: اللي بيسيء استخدام الحرية بيتأخر.",
+   "kw": [
+    "no|not",
+    "disciplin|keep up|control|succe",
+    "misuse|behind|fail|drop",
+    "freedom|free|lecturer|attend"
+   ]
+  },
+  {
+   "position": 36,
+   "type": "essay",
+   "section": "3. Reading (2)",
+   "prompt": "What is the main consequence of poor time management for university students? Justify your answer with two facts from paragraph three.",
+   "minWords": 15,
+   "points": 1,
+   "auto": true,
+   "passage": "The transition from secondary school to university is one of the biggest changes in a young person’s life. Students suddenly find themselves in a completely different environment where they must take responsibility for their own learning, decisions, and daily routines. While some students feel nervous and uncertain about this new stage, others see it as an exciting opportunity to become more independent and explore new experiences.\n\nOne of the most noticeable differences between school and university is the level of freedom students enjoy. After spending many years wearing school uniforms and following strict rules, many students are delighted to have more control over their lives. The writer of this passage, for example, was thrilled to get rid of the school uniform and enjoy a more relaxed lifestyle. Although universities still have rules, they are generally fewer and less restrictive than those in schools. Students are expected to attend tutorials, complete assignments, and meet academic requirements, but they are often free to decide how they manage their time.\n\nAt university, learning is also very different. Lecturers do not closely monitor students or remind them to complete their work. Instead, they provide information, guidance, and academic knowledge that students are expected to understand and study independently. In many cases, attending lectures is not compulsory, which means students must be disciplined enough to keep up with their studies. Unfortunately, some students misuse this freedom and fall behind in their coursework. As a result, they may become discouraged and eventually drop out of university altogether.\n\nFor this reason, self-control and determination are essential qualities for university students. Finding the right balance between freedom and responsibility can be difficult, especially during the first year. However, students who successfully adapt to university life often gain valuable life skills. They learn how to organize their time, solve problems independently, and take responsibility for their future. These experiences help them become more confident and prepared for adult life.\n\nIn conclusion, university life offers both freedom and challenges. Success at university requires motivation, independence, and a strong commitment to learning. Although the journey may not always be easy, the rewards are often worth the effort, as students develop both academically and personally.",
+   "model": "Students fall behind, become discouraged and may drop out. Facts: some misuse their freedom and fall behind in coursework; they may then drop out altogether.",
+   "explain": "التأخر في الدراسة بيؤدي للإحباط وترك الجامعة.",
+   "kw": [
+    "behind|late|fail",
+    "discourag|frustrat|sad|upset",
+    "drop|leave|quit",
+    "misuse|freedom|coursework|work"
+   ]
+  },
+  {
+   "position": 37,
+   "type": "mcq",
+   "section": "3. Reading (2)",
+   "prompt": "What can be inferred about university lecturers?",
+   "options": [
+    "They encourage students to rely on themselves academically.",
+    "They spend most of their time checking assignments.",
+    "They require students to attend every lecture offered.",
+    "They follow students closely throughout the semester."
+   ],
+   "correct": 0,
+   "passage": "The transition from secondary school to university is one of the biggest changes in a young person’s life. Students suddenly find themselves in a completely different environment where they must take responsibility for their own learning, decisions, and daily routines. While some students feel nervous and uncertain about this new stage, others see it as an exciting opportunity to become more independent and explore new experiences.\n\nOne of the most noticeable differences between school and university is the level of freedom students enjoy. After spending many years wearing school uniforms and following strict rules, many students are delighted to have more control over their lives. The writer of this passage, for example, was thrilled to get rid of the school uniform and enjoy a more relaxed lifestyle. Although universities still have rules, they are generally fewer and less restrictive than those in schools. Students are expected to attend tutorials, complete assignments, and meet academic requirements, but they are often free to decide how they manage their time.\n\nAt university, learning is also very different. Lecturers do not closely monitor students or remind them to complete their work. Instead, they provide information, guidance, and academic knowledge that students are expected to understand and study independently. In many cases, attending lectures is not compulsory, which means students must be disciplined enough to keep up with their studies. Unfortunately, some students misuse this freedom and fall behind in their coursework. As a result, they may become discouraged and eventually drop out of university altogether.\n\nFor this reason, self-control and determination are essential qualities for university students. Finding the right balance between freedom and responsibility can be difficult, especially during the first year. However, students who successfully adapt to university life often gain valuable life skills. They learn how to organize their time, solve problems independently, and take responsibility for their future. These experiences help them become more confident and prepared for adult life.\n\nIn conclusion, university life offers both freedom and challenges. Success at university requires motivation, independence, and a strong commitment to learning. Although the journey may not always be easy, the rewards are often worth the effort, as students develop both academically and personally.",
+   "points": 1,
+   "explain": "المحاضرين بيدوا المعلومات والطلبة بيذاكروا لوحدهم."
+  },
+  {
+   "position": 38,
+   "type": "mcq",
+   "section": "3. Reading (2)",
+   "prompt": "What does the writer suggest about freedom at university?",
+   "options": [
+    "It allows students to avoid academic obligations.",
+    "It reduces the need for personal organization.",
+    "It requires students to make responsible choices.",
+    "It guarantees success for motivated learners."
+   ],
+   "correct": 2,
+   "passage": "The transition from secondary school to university is one of the biggest changes in a young person’s life. Students suddenly find themselves in a completely different environment where they must take responsibility for their own learning, decisions, and daily routines. While some students feel nervous and uncertain about this new stage, others see it as an exciting opportunity to become more independent and explore new experiences.\n\nOne of the most noticeable differences between school and university is the level of freedom students enjoy. After spending many years wearing school uniforms and following strict rules, many students are delighted to have more control over their lives. The writer of this passage, for example, was thrilled to get rid of the school uniform and enjoy a more relaxed lifestyle. Although universities still have rules, they are generally fewer and less restrictive than those in schools. Students are expected to attend tutorials, complete assignments, and meet academic requirements, but they are often free to decide how they manage their time.\n\nAt university, learning is also very different. Lecturers do not closely monitor students or remind them to complete their work. Instead, they provide information, guidance, and academic knowledge that students are expected to understand and study independently. In many cases, attending lectures is not compulsory, which means students must be disciplined enough to keep up with their studies. Unfortunately, some students misuse this freedom and fall behind in their coursework. As a result, they may become discouraged and eventually drop out of university altogether.\n\nFor this reason, self-control and determination are essential qualities for university students. Finding the right balance between freedom and responsibility can be difficult, especially during the first year. However, students who successfully adapt to university life often gain valuable life skills. They learn how to organize their time, solve problems independently, and take responsibility for their future. These experiences help them become more confident and prepared for adult life.\n\nIn conclusion, university life offers both freedom and challenges. Success at university requires motivation, independence, and a strong commitment to learning. Although the journey may not always be easy, the rewards are often worth the effort, as students develop both academically and personally.",
+   "points": 1,
+   "explain": "الحرية محتاجة انضباط واختيارات مسؤولة."
+  },
+  {
+   "position": 39,
+   "type": "mcq",
+   "section": "3. Reading (2)",
+   "prompt": "Which of the following best summarizes the passage?",
+   "options": [
+    "University students need self-discipline to balance freedom and academic responsibilities.",
+    "University students prefer freedom because it allows them to avoid strict school rules.",
+    "University students enjoy independence although many dislike academic requirements.",
+    "University students face challenges because lecturers expect them to attend all lectures."
+   ],
+   "correct": 0,
+   "passage": "The transition from secondary school to university is one of the biggest changes in a young person’s life. Students suddenly find themselves in a completely different environment where they must take responsibility for their own learning, decisions, and daily routines. While some students feel nervous and uncertain about this new stage, others see it as an exciting opportunity to become more independent and explore new experiences.\n\nOne of the most noticeable differences between school and university is the level of freedom students enjoy. After spending many years wearing school uniforms and following strict rules, many students are delighted to have more control over their lives. The writer of this passage, for example, was thrilled to get rid of the school uniform and enjoy a more relaxed lifestyle. Although universities still have rules, they are generally fewer and less restrictive than those in schools. Students are expected to attend tutorials, complete assignments, and meet academic requirements, but they are often free to decide how they manage their time.\n\nAt university, learning is also very different. Lecturers do not closely monitor students or remind them to complete their work. Instead, they provide information, guidance, and academic knowledge that students are expected to understand and study independently. In many cases, attending lectures is not compulsory, which means students must be disciplined enough to keep up with their studies. Unfortunately, some students misuse this freedom and fall behind in their coursework. As a result, they may become discouraged and eventually drop out of university altogether.\n\nFor this reason, self-control and determination are essential qualities for university students. Finding the right balance between freedom and responsibility can be difficult, especially during the first year. However, students who successfully adapt to university life often gain valuable life skills. They learn how to organize their time, solve problems independently, and take responsibility for their future. These experiences help them become more confident and prepared for adult life.\n\nIn conclusion, university life offers both freedom and challenges. Success at university requires motivation, independence, and a strong commitment to learning. Although the journey may not always be easy, the rewards are often worth the effort, as students develop both academically and personally.",
+   "points": 1,
+   "explain": "دي بتجمع الفكرتين: الحرية والمسؤولية."
+  },
+  {
+   "position": 40,
+   "type": "mcq",
+   "section": "3. Reading (2)",
+   "prompt": "What does the pronoun “they” in “they may become discouraged” refer to?",
+   "options": [
+    "Lecturers.",
+    "Students.",
+    "Universities.",
+    "Parents."
+   ],
+   "correct": 1,
+   "passage": "The transition from secondary school to university is one of the biggest changes in a young person’s life. Students suddenly find themselves in a completely different environment where they must take responsibility for their own learning, decisions, and daily routines. While some students feel nervous and uncertain about this new stage, others see it as an exciting opportunity to become more independent and explore new experiences.\n\nOne of the most noticeable differences between school and university is the level of freedom students enjoy. After spending many years wearing school uniforms and following strict rules, many students are delighted to have more control over their lives. The writer of this passage, for example, was thrilled to get rid of the school uniform and enjoy a more relaxed lifestyle. Although universities still have rules, they are generally fewer and less restrictive than those in schools. Students are expected to attend tutorials, complete assignments, and meet academic requirements, but they are often free to decide how they manage their time.\n\nAt university, learning is also very different. Lecturers do not closely monitor students or remind them to complete their work. Instead, they provide information, guidance, and academic knowledge that students are expected to understand and study independently. In many cases, attending lectures is not compulsory, which means students must be disciplined enough to keep up with their studies. Unfortunately, some students misuse this freedom and fall behind in their coursework. As a result, they may become discouraged and eventually drop out of university altogether.\n\nFor this reason, self-control and determination are essential qualities for university students. Finding the right balance between freedom and responsibility can be difficult, especially during the first year. However, students who successfully adapt to university life often gain valuable life skills. They learn how to organize their time, solve problems independently, and take responsibility for their future. These experiences help them become more confident and prepared for adult life.\n\nIn conclusion, university life offers both freedom and challenges. Success at university requires motivation, independence, and a strong commitment to learning. Although the journey may not always be easy, the rewards are often worth the effort, as students develop both academically and personally.",
+   "points": 1,
+   "explain": "الضمير they راجع على الطلبة اللي أساءوا استخدام الحرية."
+  },
+  {
+   "position": 41,
+   "type": "mcq",
+   "section": "4. Choose the translation",
+   "prompt": "Although social media platforms facilitate communication between people worldwide, they can cause severe social isolation if they are used excessively.",
+   "options": [
+    "على الرغم من أن منصات التواصل الاجتماعي تسهل الاتصال بين البشر حول العالم، إلا أنها قد تسبب عزلة اجتماعية شديدة إذا تم استخدامها بشكل مفرط.",
+    "لأن منصات التواصل الاجتماعي تصعب الاتصال بين البشر حول العالم، فإنها لن تسبب عزلة اجتماعية شديدة إذا تم استخدامها بشكل مفرط.",
+    "على الرغم من أن منصات التواصل الاجتماعي تسهل الاتصال بين البشر حول العالم، إلا أنها قد تسبب عزلة اجتماعية شديدة إذا تم استخدامها بشكل نادر.",
+    "بناءً على أن منصات التواصل الرقمي تمنع الاتصال بين البشر حول العالم، إلا أنها قد تسبب أزمة اجتماعية شديدة إذا تم إهمالها بشكل مفرط."
+   ],
+   "correct": 0,
+   "points": 1,
+   "explain": "ترجمت Although و facilitate و excessively (بشكل مفرط) صح."
+  },
+  {
+   "position": 42,
+   "type": "mcq",
+   "section": "4. Choose the translation",
+   "prompt": "تسعى الدولة جاهدة لتطوير المستشفيات الحكومية وتدريب الأطباء من أجل تقديم خدمات طبية متميزة لجميع المواطنين بالمجان.",
+   "options": [
+    "The state thinks of developing public hospitals and training doctors in order to provide excellent medical services to most citizens for free.",
+    "The state strives to establish public hospitals and help doctors in order to provide common medical services to all citizens for free.",
+    "The state strives to develop public hospitals and train doctors in order to provide excellent medical services to all citizens for free.",
+    "The state strives to develop private hospitals and train students in order to provide expensive medical services to some citizens for free."
+   ],
+   "correct": 2,
+   "points": 1,
+   "explain": "strives = تسعى جاهدة، و develop = تطوير، و public = حكومية."
+  },
+  {
+   "position": 43,
+   "type": "essay",
+   "section": "5. Translation",
+   "prompt": "Translate into Arabic:\nModern technology has changed how people communicate, but we must use it wisely to maintain face-to-face relationships.",
+   "minWords": 12,
+   "points": 2,
+   "auto": true,
+   "lang": "ar",
+   "model": "غيرت التكنولوجيا الحديثة طريقة تواصل الناس، ولكن يجب علينا استخدامها بحكمة للحفاظ على العلاقات وجهًا لوجه.",
+   "explain": "wisely = بحكمة، و face-to-face = وجهًا لوجه.",
+   "kw": [
+    "تكنولوجي|تقني",
+    "غير|غيرت|تغير|بدل",
+    "تواصل|اتصال|يتواصل",
+    "بحكمه|حكمه|بعقل|بذكاء",
+    "علاق|روابط",
+    "وجها|وجه"
+   ]
+  },
+  {
+   "position": 44,
+   "type": "essay",
+   "section": "5. Translation",
+   "prompt": "Translate into English:\nتسعى وزارة التربية والتعليم إلى دمج مهارات التفكير النقدي في المناهج الدراسية لمساعدة الطلاب على تحليل المعلومات بشكل صحيح والابتعاد عن الحفظ التقليدي.",
+   "minWords": 22,
+   "points": 2,
+   "auto": true,
+   "model": "The Ministry of Education seeks to integrate critical thinking skills into the curricula to help students analyse information correctly and move away from traditional memorisation.",
+   "explain": "تسعى = seeks to، دمج = integrate، الحفظ = memorisation.",
+   "kw": [
+    "ministry",
+    "seek|striv|aim|try|work",
+    "integrat|includ|merg|add",
+    "critical",
+    "curricul|syllab|subject",
+    "analy",
+    "information|data",
+    "memori|rote"
+   ]
+  },
+  {
+   "position": 45,
+   "type": "rewrite",
+   "section": "6. Rewrite",
+   "prompt": "Rewrite using the word(s) in brackets:",
+   "source": "Ahmed started learning English in 2015 and he still studies it now.",
+   "keyword": "(for)",
+   "accepted": [
+    "Ahmed has been learning English for 11 years",
+    "Ahmed has learnt English for 11 years",
+    "Ahmed has been studying English for 11 years",
+    "Ahmed has studied English for 11 years"
+   ],
+   "points": 1,
+   "explain": "حدث بدأ في الماضي ومستمر: مضارع تام مستمر + for + المدة."
+  },
+  {
+   "position": 46,
+   "type": "rewrite",
+   "section": "6. Rewrite",
+   "prompt": "Rewrite using the word(s) in brackets:",
+   "source": "This is the most delicious cake I have ever eaten.",
+   "keyword": "(never)",
+   "accepted": [
+    "I have never eaten a more delicious cake than this",
+    "I have never eaten a more delicious cake than this one"
+   ],
+   "points": 1,
+   "explain": "الأفضل على الإطلاق = never + مضارع تام + صفة مقارنة + than."
+  },
+  {
+   "position": 47,
+   "type": "rewrite",
+   "section": "6. Rewrite",
+   "prompt": "Rewrite using the word(s) in brackets:",
+   "source": "I haven’t played football since 2022.",
+   "keyword": "(The last time)",
+   "accepted": [
+    "The last time I played football was in 2022"
+   ],
+   "points": 1,
+   "explain": "haven't since = The last time I ... was in + السنة."
+  },
+  {
+   "position": 48,
+   "type": "rewrite",
+   "section": "6. Rewrite",
+   "prompt": "Rewrite using the word(s) in brackets:",
+   "source": "She has lived in Luxor for 10 years.",
+   "keyword": "(ago)",
+   "accepted": [
+    "She started living in Luxor 10 years ago",
+    "She started to live in Luxor 10 years ago",
+    "She moved to Luxor 10 years ago"
+   ],
+   "points": 1,
+   "explain": "for + مدة مستمرة = started ... + المدة + ago."
+  },
+  {
+   "position": 49,
+   "type": "cloze",
+   "section": "7. Complete the text",
+   "prompt": "Choose the correct form for each space:",
+   "text": "Online shopping can sometimes create confusion. This happens when customers receive many recommendations and {1} from different apps. Companies {2} their techniques to influence customers’ preferences recently. A countdown or a sense of urgency {3} people make more purchases in recent years. Some customers {4} for these tricks since these techniques began. Over the years, wise people {5} sales pressure. Also, they have reduced unnecessary {6} before buying something.",
+   "blanks": [
+    {
+     "hint": "notify",
+     "correct": "notifications",
+     "wrong": [
+      "notify",
+      "notified"
+     ]
+    },
+    {
+     "hint": "modernize",
+     "correct": "have modernized",
+     "wrong": [
+      "modernize",
+      "modernizing"
+     ]
+    },
+    {
+     "hint": "make",
+     "correct": "has made",
+     "wrong": [
+      "have made",
+      "making"
+     ]
+    },
+    {
+     "hint": "fall",
+     "correct": "have fallen",
+     "wrong": [
+      "fell",
+      "have fell"
+     ]
+    },
+    {
+     "hint": "resist",
+     "correct": "have resisted",
+     "wrong": [
+      "resisting",
+      "has resisted"
+     ]
+    },
+    {
+     "hint": "consume",
+     "correct": "consumption",
+     "wrong": [
+      "consume",
+      "consumer"
+     ]
+    }
+   ],
+   "points": 3,
+   "explain": "(1) اسم جمع، (2) و(4) و(5) مضارع تام مع فاعل جمع، (3) فاعل مفرد has made، (6) اسم بعد صفة."
+  },
+  {
+   "position": 50,
+   "type": "essay",
+   "section": "8. Writing",
+   "prompt": "Write an essay of (150–180) words on ONE of these topics:\n1. An opinion article: does social media encourage unhealthy consumption habits? Give reasons and real-life examples.\n2. Brand culture has more negative than positive effects on young people today. Do you agree or disagree?\n3. A review of an educational app you have used recently: benefits, drawbacks and a clear recommendation.",
+   "minWords": 150,
+   "points": 5,
+   "auto": true,
+   "maxWords": 180,
+   "explain": "ابدأ بمقدمة ورأيك، وبعدين أسباب بأمثلة، وخاتمة."
+  },
+  {
+   "position": 51,
+   "type": "essay",
+   "section": "8. Writing",
+   "prompt": "Write a hook and a thesis sentence for an essay about “sales culture”.",
+   "minWords": 25,
+   "points": 2,
+   "auto": true,
+   "explain": "الـ hook جملة تشد القارئ، والـ thesis تحدد رأيك."
+  }
+ ]
+}

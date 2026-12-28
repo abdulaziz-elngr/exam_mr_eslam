@@ -1,0 +1,425 @@
+{
+ "slug": "first-secondary-u1-4",
+ "title": "First Secondary · Test on Units 1–4",
+ "subtitle": "Units 1–4",
+ "durationMinutes": 90,
+ "maxAttempts": 1,
+ "windowDays": 5,
+ "questions": [
+  {
+   "position": 1,
+   "type": "mcq",
+   "section": "1. Choose TWO correct answers",
+   "prompt": "The word “depletion” is antonymous with ______. (Choose TWO)",
+   "options": [
+    "increase",
+    "draining",
+    "growth",
+    "apathy",
+    "dirt"
+   ],
+   "multi": [
+    0,
+    2
+   ],
+   "points": 2,
+   "explain": "depletion معناها نقص واستنزاف، وعكسها increase و growth."
+  },
+  {
+   "position": 2,
+   "type": "mcq",
+   "section": "1. Choose TWO correct answers",
+   "prompt": "“Years of neglect began to ‘ruin’ the ancient temple.” The word “ruin” is the opposite of ______. (Choose TWO)",
+   "options": [
+    "destroy",
+    "restore",
+    "repair",
+    "attack",
+    "defend"
+   ],
+   "multi": [
+    1,
+    2
+   ],
+   "points": 2,
+   "explain": "ruin معناها يدمر، وعكسها restore (يرمم) و repair (يصلح)."
+  },
+  {
+   "position": 3,
+   "type": "mcq",
+   "section": "2. Vocabulary & Grammar",
+   "prompt": "Aya always buys ______ products to help the planet.",
+   "options": [
+    "eco-friendly",
+    "costly",
+    "essential",
+    "global"
+   ],
+   "correct": 0,
+   "points": 1,
+   "explain": "eco-friendly صديقة للبيئة، وهي اللي بتساعد الكوكب."
+  },
+  {
+   "position": 4,
+   "type": "mcq",
+   "section": "2. Vocabulary & Grammar",
+   "prompt": "A/An ______ environment at school helps students learn better and feel more comfortable.",
+   "options": [
+    "noisy",
+    "negative",
+    "positive",
+    "excited"
+   ],
+   "correct": 2,
+   "points": 1,
+   "explain": "البيئة اللي بتريح الطلبة وتحسن تعلمهم تبقى positive (إيجابية)."
+  },
+  {
+   "position": 5,
+   "type": "mcq",
+   "section": "2. Vocabulary & Grammar",
+   "prompt": "Aya ______ for cleaner water in her town.",
+   "options": [
+    "campaign",
+    "campaigned",
+    "campaigner",
+    "campaigns"
+   ],
+   "correct": 1,
+   "points": 1,
+   "explain": "محتاجين فعل في الماضي، و campaigned for يعني نظمت حملة من أجل."
+  },
+  {
+   "position": 6,
+   "type": "mcq",
+   "section": "2. Vocabulary & Grammar",
+   "prompt": "After receiving his Nobel Prize, the scientist stepped forward to ______.",
+   "options": [
+    "make a confession",
+    "give a speech",
+    "give evidence",
+    "make a request"
+   ],
+   "correct": 1,
+   "points": 1,
+   "explain": "الفائز بجايزة نوبل بيتقدم عشان يلقي كلمة: give a speech."
+  },
+  {
+   "position": 7,
+   "type": "mcq",
+   "section": "2. Vocabulary & Grammar",
+   "prompt": "A good friend is someone who can ______ advice when you are confused or facing a problem.",
+   "options": [
+    "give",
+    "cause",
+    "create",
+    "ignore"
+   ],
+   "correct": 0,
+   "points": 1,
+   "explain": "التعبير الصحيح give advice (يقدم نصيحة)."
+  },
+  {
+   "position": 8,
+   "type": "mcq",
+   "section": "2. Vocabulary & Grammar",
+   "prompt": "The advertisement was ______ because the product didn’t work as promised.",
+   "options": [
+    "misunderstanding",
+    "misleading",
+    "correct",
+    "reliable"
+   ],
+   "correct": 1,
+   "points": 1,
+   "explain": "المنتج ما اشتغلش زي الوعد، يبقى الإعلان misleading (مضلل)."
+  },
+  {
+   "position": 9,
+   "type": "mcq",
+   "section": "2. Vocabulary & Grammar",
+   "prompt": "I ______ out of the boat when I dropped my camera.",
+   "options": [
+    "was leaning",
+    "have leant",
+    "lean",
+    "am leaning"
+   ],
+   "correct": 0,
+   "points": 1,
+   "explain": "ماضي مستمر لحدث كان شغال وقطعه حدث تاني (when I dropped)."
+  },
+  {
+   "position": 10,
+   "type": "mcq",
+   "section": "2. Vocabulary & Grammar",
+   "prompt": "A: You ______ drink any coffee. It’s not good for your weak heart. B: OK, doctor.",
+   "options": [
+    "mustn’t",
+    "shouldn’t",
+    "must",
+    "should"
+   ],
+   "correct": 0,
+   "points": 1,
+   "explain": "mustn't للمنع، لأن القهوة خطر على القلب."
+  },
+  {
+   "position": 11,
+   "type": "mcq",
+   "section": "2. Vocabulary & Grammar",
+   "prompt": "Omar has decided ______ with his father when he finishes university.",
+   "options": [
+    "to work",
+    "to be worked",
+    "working",
+    "to working"
+   ],
+   "correct": 0,
+   "points": 1,
+   "explain": "بعد decide بييجي to + المصدر."
+  },
+  {
+   "position": 12,
+   "type": "mcq",
+   "section": "2. Vocabulary & Grammar",
+   "prompt": "The thesis statement is ______.",
+   "options": [
+    "a question",
+    "the main idea",
+    "a summary",
+    "a title"
+   ],
+   "correct": 1,
+   "points": 1,
+   "explain": "thesis statement هي الجملة اللي بتعبر عن الفكرة الرئيسية."
+  },
+  {
+   "position": 13,
+   "type": "mcq",
+   "section": "2. Vocabulary & Grammar",
+   "prompt": "The “______” goes at the top of a formal email.",
+   "options": [
+    "subject",
+    "signature",
+    "attachment",
+    "closing"
+   ],
+   "correct": 0,
+   "points": 1,
+   "explain": "خانة subject (موضوع الرسالة) بتبقى في أول الإيميل."
+  },
+  {
+   "position": 14,
+   "type": "mcq",
+   "section": "3. Reading",
+   "prompt": "What is the main idea of the passage?",
+   "options": [
+    "Using our minds well leads to success and growth.",
+    "Physical health is more important than mental health.",
+    "Group study is not recommended for students.",
+    "Memorizing facts is the best way to learn effectively."
+   ],
+   "correct": 0,
+   "passage": "Using our minds profitably in education means making the most of our mental abilities to achieve academic success and personal growth. To do this, students should develop critical thinking skills, which involve analyzing information, questioning assumptions, and making reasoned decisions. Instead of memorizing facts, learners should strive to understand concepts and apply them to real-life situations. Setting clear goals and managing time effectively are also essential. By organizing study schedules and prioritizing tasks, students can avoid procrastination and reduce stress.\n\nAnother important aspect is maintaining curiosity and a love for learning. When students are genuinely interested in a subject, they are more likely to engage deeply and retain knowledge. Collaboration with peers can also enhance understanding, as discussing ideas exposes students to different perspectives. Additionally, taking care of one’s mental and physical health supports cognitive function. Regular exercise, sufficient sleep, and healthy eating habits contribute to better concentration and memory.\n\nFinally, embracing mistakes as learning opportunities is crucial. Instead of fearing failure, students should reflect on errors and seek ways to improve. By adopting a growth mindset, individuals can overcome challenges and continue to develop their abilities.\n\nIn summary, using our minds profitably in education requires active engagement, effective strategies, and a positive attitude toward learning.",
+   "points": 2,
+   "explain": "القطعة كلها عن استغلال العقل صح للنجاح والنمو."
+  },
+  {
+   "position": 15,
+   "type": "mcq",
+   "section": "3. Reading",
+   "prompt": "Which is NOT mentioned as a way to support cognitive function?",
+   "options": [
+    "Regular exercise and physical activity.",
+    "Sufficient sleep and rest each night.",
+    "Healthy eating habits and good nutrition.",
+    "Watching television for long hours."
+   ],
+   "correct": 3,
+   "passage": "Using our minds profitably in education means making the most of our mental abilities to achieve academic success and personal growth. To do this, students should develop critical thinking skills, which involve analyzing information, questioning assumptions, and making reasoned decisions. Instead of memorizing facts, learners should strive to understand concepts and apply them to real-life situations. Setting clear goals and managing time effectively are also essential. By organizing study schedules and prioritizing tasks, students can avoid procrastination and reduce stress.\n\nAnother important aspect is maintaining curiosity and a love for learning. When students are genuinely interested in a subject, they are more likely to engage deeply and retain knowledge. Collaboration with peers can also enhance understanding, as discussing ideas exposes students to different perspectives. Additionally, taking care of one’s mental and physical health supports cognitive function. Regular exercise, sufficient sleep, and healthy eating habits contribute to better concentration and memory.\n\nFinally, embracing mistakes as learning opportunities is crucial. Instead of fearing failure, students should reflect on errors and seek ways to improve. By adopting a growth mindset, individuals can overcome challenges and continue to develop their abilities.\n\nIn summary, using our minds profitably in education requires active engagement, effective strategies, and a positive attitude toward learning.",
+   "points": 2,
+   "explain": "القطعة ذكرت الرياضة والنوم والأكل الصحي، وما ذكرتش التلفزيون."
+  },
+  {
+   "position": 16,
+   "type": "mcq",
+   "section": "3. Reading",
+   "prompt": "What is likely to happen if a student organizes their study schedule?",
+   "options": [
+    "They will become more stressed and anxious.",
+    "They will avoid procrastination and stress.",
+    "They will forget important information.",
+    "They will lose interest in learning."
+   ],
+   "correct": 1,
+   "passage": "Using our minds profitably in education means making the most of our mental abilities to achieve academic success and personal growth. To do this, students should develop critical thinking skills, which involve analyzing information, questioning assumptions, and making reasoned decisions. Instead of memorizing facts, learners should strive to understand concepts and apply them to real-life situations. Setting clear goals and managing time effectively are also essential. By organizing study schedules and prioritizing tasks, students can avoid procrastination and reduce stress.\n\nAnother important aspect is maintaining curiosity and a love for learning. When students are genuinely interested in a subject, they are more likely to engage deeply and retain knowledge. Collaboration with peers can also enhance understanding, as discussing ideas exposes students to different perspectives. Additionally, taking care of one’s mental and physical health supports cognitive function. Regular exercise, sufficient sleep, and healthy eating habits contribute to better concentration and memory.\n\nFinally, embracing mistakes as learning opportunities is crucial. Instead of fearing failure, students should reflect on errors and seek ways to improve. By adopting a growth mindset, individuals can overcome challenges and continue to develop their abilities.\n\nIn summary, using our minds profitably in education requires active engagement, effective strategies, and a positive attitude toward learning.",
+   "points": 2,
+   "explain": "القطعة قالت إن تنظيم الجدول بيجنب التسويف ويقلل التوتر."
+  },
+  {
+   "position": 17,
+   "type": "mcq",
+   "section": "3. Reading",
+   "prompt": "Developing critical thinking skills involves ______.",
+   "options": [
+    "analyzing and questioning information",
+    "copying others’ ideas without thinking",
+    "avoiding all difficult subjects",
+    "memorizing facts and figures only"
+   ],
+   "correct": 0,
+   "passage": "Using our minds profitably in education means making the most of our mental abilities to achieve academic success and personal growth. To do this, students should develop critical thinking skills, which involve analyzing information, questioning assumptions, and making reasoned decisions. Instead of memorizing facts, learners should strive to understand concepts and apply them to real-life situations. Setting clear goals and managing time effectively are also essential. By organizing study schedules and prioritizing tasks, students can avoid procrastination and reduce stress.\n\nAnother important aspect is maintaining curiosity and a love for learning. When students are genuinely interested in a subject, they are more likely to engage deeply and retain knowledge. Collaboration with peers can also enhance understanding, as discussing ideas exposes students to different perspectives. Additionally, taking care of one’s mental and physical health supports cognitive function. Regular exercise, sufficient sleep, and healthy eating habits contribute to better concentration and memory.\n\nFinally, embracing mistakes as learning opportunities is crucial. Instead of fearing failure, students should reflect on errors and seek ways to improve. By adopting a growth mindset, individuals can overcome challenges and continue to develop their abilities.\n\nIn summary, using our minds profitably in education requires active engagement, effective strategies, and a positive attitude toward learning.",
+   "points": 2,
+   "explain": "التفكير النقدي يشمل تحليل المعلومات ومساءلتها."
+  },
+  {
+   "position": 18,
+   "type": "mcq",
+   "section": "3. Reading",
+   "prompt": "How does collaboration differ from studying alone?",
+   "options": [
+    "Collaboration causes confusion and mistakes.",
+    "Studying alone improves memory skills.",
+    "Collaboration exposes students to new ideas.",
+    "Studying alone is always more effective."
+   ],
+   "correct": 2,
+   "passage": "Using our minds profitably in education means making the most of our mental abilities to achieve academic success and personal growth. To do this, students should develop critical thinking skills, which involve analyzing information, questioning assumptions, and making reasoned decisions. Instead of memorizing facts, learners should strive to understand concepts and apply them to real-life situations. Setting clear goals and managing time effectively are also essential. By organizing study schedules and prioritizing tasks, students can avoid procrastination and reduce stress.\n\nAnother important aspect is maintaining curiosity and a love for learning. When students are genuinely interested in a subject, they are more likely to engage deeply and retain knowledge. Collaboration with peers can also enhance understanding, as discussing ideas exposes students to different perspectives. Additionally, taking care of one’s mental and physical health supports cognitive function. Regular exercise, sufficient sleep, and healthy eating habits contribute to better concentration and memory.\n\nFinally, embracing mistakes as learning opportunities is crucial. Instead of fearing failure, students should reflect on errors and seek ways to improve. By adopting a growth mindset, individuals can overcome challenges and continue to develop their abilities.\n\nIn summary, using our minds profitably in education requires active engagement, effective strategies, and a positive attitude toward learning.",
+   "points": 2,
+   "explain": "القطعة قالت إن النقاش مع الزملاء بيعرض الطلبة لوجهات نظر مختلفة."
+  },
+  {
+   "position": 19,
+   "type": "mcq",
+   "section": "3. Reading",
+   "prompt": "The author thinks that making mistakes ______.",
+   "options": [
+    "means failure in education",
+    "should be punished strictly",
+    "should be hidden from others",
+    "is valuable learning chances"
+   ],
+   "correct": 3,
+   "passage": "Using our minds profitably in education means making the most of our mental abilities to achieve academic success and personal growth. To do this, students should develop critical thinking skills, which involve analyzing information, questioning assumptions, and making reasoned decisions. Instead of memorizing facts, learners should strive to understand concepts and apply them to real-life situations. Setting clear goals and managing time effectively are also essential. By organizing study schedules and prioritizing tasks, students can avoid procrastination and reduce stress.\n\nAnother important aspect is maintaining curiosity and a love for learning. When students are genuinely interested in a subject, they are more likely to engage deeply and retain knowledge. Collaboration with peers can also enhance understanding, as discussing ideas exposes students to different perspectives. Additionally, taking care of one’s mental and physical health supports cognitive function. Regular exercise, sufficient sleep, and healthy eating habits contribute to better concentration and memory.\n\nFinally, embracing mistakes as learning opportunities is crucial. Instead of fearing failure, students should reflect on errors and seek ways to improve. By adopting a growth mindset, individuals can overcome challenges and continue to develop their abilities.\n\nIn summary, using our minds profitably in education requires active engagement, effective strategies, and a positive attitude toward learning.",
+   "points": 2,
+   "explain": "القطعة اعتبرت الأخطاء فرص للتعلم."
+  },
+  {
+   "position": 20,
+   "type": "mcq",
+   "section": "3. Reading",
+   "prompt": "What does “procrastination” most likely mean?",
+   "options": [
+    "Finishing tasks early and quickly.",
+    "Delaying or postponing important tasks.",
+    "Organizing study schedules carefully.",
+    "Always prioritizing important work."
+   ],
+   "correct": 1,
+   "passage": "Using our minds profitably in education means making the most of our mental abilities to achieve academic success and personal growth. To do this, students should develop critical thinking skills, which involve analyzing information, questioning assumptions, and making reasoned decisions. Instead of memorizing facts, learners should strive to understand concepts and apply them to real-life situations. Setting clear goals and managing time effectively are also essential. By organizing study schedules and prioritizing tasks, students can avoid procrastination and reduce stress.\n\nAnother important aspect is maintaining curiosity and a love for learning. When students are genuinely interested in a subject, they are more likely to engage deeply and retain knowledge. Collaboration with peers can also enhance understanding, as discussing ideas exposes students to different perspectives. Additionally, taking care of one’s mental and physical health supports cognitive function. Regular exercise, sufficient sleep, and healthy eating habits contribute to better concentration and memory.\n\nFinally, embracing mistakes as learning opportunities is crucial. Instead of fearing failure, students should reflect on errors and seek ways to improve. By adopting a growth mindset, individuals can overcome challenges and continue to develop their abilities.\n\nIn summary, using our minds profitably in education requires active engagement, effective strategies, and a positive attitude toward learning.",
+   "points": 2,
+   "explain": "procrastination يعني التسويف وتأجيل المهام."
+  },
+  {
+   "position": 21,
+   "type": "mcq",
+   "section": "4. Translation",
+   "prompt": "Some people appear very kind and generous when you meet them for the first time, but after some time you may discover that they were only pretending in order to gain your trust.",
+   "options": [
+    "يبدو بعض الناس طيبين وودودين جدًا عندما تقابلهم لأول مرة، لكن بعد وقت طويل قد تكتشف أنهم كانوا يتظاهرون فقط من أجل كسب المال.",
+    "يبدو بعض الناس طيبين وكرماء جدًا عندما تقابلهم لأول مرة، ولكن بعد فترة قد تكتشف أنهم كانوا يتفاعلون فقط من أجل كسب الاحترام.",
+    "يبدو بعض الناس طيبين ولطفاء جدًا عندما تقابلهم لأول مرة، ولكن بعد أيام لا تكتشف أنهم كانوا يتظاهرون فقط من أجل كسب ثقتك.",
+    "يبدو بعض الناس طيبين وكرماء جدًا عندما تقابلهم لأول مرة، ولكن بعد فترة قد تكتشف أنهم كانوا يتظاهرون فقط من أجل كسب ثقتك."
+   ],
+   "correct": 3,
+   "points": 2,
+   "explain": "الوحيدة اللي ترجمت kind and generous و after some time و gain your trust صح."
+  },
+  {
+   "position": 22,
+   "type": "mcq",
+   "section": "4. Translation",
+   "prompt": "تستخدم المدارس التكنولوجيا لتعليم البرمجة والروبوتات والمعرفة الرقمية منذ الصغر.",
+   "options": [
+    "Schools use technology to teach coding, robotics, and digital illiteracy from an early age.",
+    "Technology schools use to teaching coding, robotics, and digital literacy from an early age.",
+    "Schools use technology to teaching coding, robotics, and digital literacy from an early age.",
+    "Schools use technology to teach coding, robotics, and digital literacy from an early age."
+   ],
+   "correct": 3,
+   "points": 2,
+   "explain": "بعد use بييجي to + المصدر، و literacy (معرفة) عكس illiteracy (أمية)."
+  },
+  {
+   "position": 23,
+   "type": "essay",
+   "section": "5. Novel",
+   "prompt": "Why does Santiago continue fighting the fish even when his body is weak and broken?",
+   "minWords": 12,
+   "points": 3,
+   "auto": true,
+   "model": "He fights because of his indomitable will and pride, refusing to accept defeat.",
+   "explain": "سانتياجو عنده إرادة وكبرياء ومش بيقبل الهزيمة.",
+   "kw": [
+    "will|determin|indomitable|strong",
+    "pride|proud|dignity",
+    "refus|not accept|never|doesn't give",
+    "defeat|give up|surrender|lose"
+   ]
+  },
+  {
+   "position": 24,
+   "type": "essay",
+   "section": "5. Novel",
+   "prompt": "How did Santiago encourage himself during the struggle?",
+   "minWords": 12,
+   "points": 3,
+   "auto": true,
+   "model": "He encouraged himself by talking to the fish and remembering DiMaggio’s example.",
+   "explain": "كان بيشجع نفسه بالكلام مع السمكة وتذكر DiMaggio.",
+   "kw": [
+    "talk|spoke|speak|said",
+    "fish|himself|marlin",
+    "dimaggio|di maggio",
+    "remember|think|thought|example"
+   ]
+  },
+  {
+   "position": 25,
+   "type": "rewrite",
+   "section": "6. Rewrite",
+   "prompt": "Rewrite using the word(s) in brackets:",
+   "source": "It is necessary to show your ID at the airport.",
+   "keyword": "(must)",
+   "accepted": [
+    "You must show your ID at the airport"
+   ],
+   "points": 3,
+   "explain": "It is necessary to = must + المصدر."
+  },
+  {
+   "position": 26,
+   "type": "rewrite",
+   "section": "6. Rewrite",
+   "prompt": "Rewrite using the word(s) in brackets:",
+   "source": "I can do what I want and you can’t stop me.",
+   "keyword": "(You can’t stop)",
+   "accepted": [
+    "You can’t stop me from doing what I want"
+   ],
+   "points": 3,
+   "explain": "stop somebody from + فعل مضاف له ing."
+  },
+  {
+   "position": 27,
+   "type": "essay",
+   "section": "7. Writing",
+   "prompt": "Write 150 words on the following topic:\n“How to avoid fake news in Egypt”",
+   "minWords": 150,
+   "points": 15,
+   "auto": true,
+   "explain": "قسّم المقال: مقدمة، وطرق التحقق من الأخبار بأمثلة، وخاتمة."
+  }
+ ]
+}

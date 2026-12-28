@@ -1,0 +1,655 @@
+{
+ "slug": "third-secondary-u4",
+ "title": "Third Secondary · Test on Unit 4",
+ "subtitle": "Unit 4",
+ "durationMinutes": 90,
+ "maxAttempts": 1,
+ "windowDays": 5,
+ "questions": [
+  {
+   "position": 1,
+   "type": "mcq",
+   "section": "1. Vocabulary",
+   "prompt": "The students here are of diverse backgrounds. A synonym for “diverse” is ______.",
+   "options": [
+    "distinct",
+    "alike",
+    "familiar",
+    "intelligent"
+   ],
+   "correct": 0,
+   "points": 1,
+   "explain": "diverse يعني متنوعين ومختلفين، وأقرب معنى distinct."
+  },
+  {
+   "position": 2,
+   "type": "mcq",
+   "section": "1. Vocabulary",
+   "prompt": "The flower has lost its vivid colour. A synonym for “vivid” is ______.",
+   "options": [
+    "gloomy",
+    "lively",
+    "typical",
+    "unimpressive"
+   ],
+   "correct": 1,
+   "points": 1,
+   "explain": "vivid يعني زاهي، ومرادفها lively."
+  },
+  {
+   "position": 3,
+   "type": "mcq",
+   "section": "1. Vocabulary",
+   "prompt": "Pollution ______ serious threats to all humans.",
+   "options": [
+    "exposes",
+    "imposes",
+    "proposes",
+    "poses"
+   ],
+   "correct": 3,
+   "points": 1,
+   "explain": "التعبير الثابت pose a threat (يشكل خطر)."
+  },
+  {
+   "position": 4,
+   "type": "mcq",
+   "section": "1. Vocabulary",
+   "prompt": "The company is so stable that it could ______ during the last crisis.",
+   "options": [
+    "drive",
+    "thrive",
+    "thirst",
+    "thrust"
+   ],
+   "correct": 1,
+   "points": 1,
+   "explain": "thrive يعني يزدهر."
+  },
+  {
+   "position": 5,
+   "type": "mcq",
+   "section": "1. Vocabulary",
+   "prompt": "To attract more men towards her, she ______ her hair blonde.",
+   "options": [
+    "beached",
+    "peached",
+    "approached",
+    "bleached"
+   ],
+   "correct": 3,
+   "points": 1,
+   "explain": "bleach يعني يفتّح لون الشعر."
+  },
+  {
+   "position": 6,
+   "type": "mcq",
+   "section": "1. Vocabulary",
+   "prompt": "Planting trees along the roads is good ______ people’s health.",
+   "options": [
+    "with",
+    "at",
+    "to",
+    "for"
+   ],
+   "correct": 3,
+   "points": 1,
+   "explain": "good for يعني مفيد لـ."
+  },
+  {
+   "position": 7,
+   "type": "mcq",
+   "section": "1. Vocabulary",
+   "prompt": "The lake is ______; I can see colourful fish moving under the surface.",
+   "options": [
+    "crystal-clear",
+    "fragile",
+    "vivid",
+    "model"
+   ],
+   "correct": 0,
+   "points": 1,
+   "explain": "شايف السمك تحت المية، يبقى صافية جدًا."
+  },
+  {
+   "position": 8,
+   "type": "mcq",
+   "section": "1. Vocabulary",
+   "prompt": "These chemicals are ______ to health; don’t touch them.",
+   "options": [
+    "hazardous",
+    "entangled",
+    "dedicated",
+    "monosyllabic"
+   ],
+   "correct": 0,
+   "points": 1,
+   "explain": "hazardous يعني خطر."
+  },
+  {
+   "position": 9,
+   "type": "mcq",
+   "section": "1. Vocabulary",
+   "prompt": "Those who ______ for equality and justice face many challenges.",
+   "options": [
+    "smuggle",
+    "strike",
+    "surrender",
+    "struggle"
+   ],
+   "correct": 3,
+   "points": 1,
+   "explain": "struggle for يعني يكافح من أجل."
+  },
+  {
+   "position": 10,
+   "type": "mcq",
+   "section": "1. Vocabulary",
+   "prompt": "The middle of a story contains the ______ of events.",
+   "options": [
+    "resolution",
+    "conclusion",
+    "introduction",
+    "development"
+   ],
+   "correct": 3,
+   "points": 1,
+   "explain": "وسط القصة فيه تطور الأحداث."
+  },
+  {
+   "position": 11,
+   "type": "mcq",
+   "section": "1. Vocabulary",
+   "prompt": "The conflict comes in the ______ of a short story.",
+   "options": [
+    "conclusion",
+    "introduction",
+    "resolution",
+    "middle"
+   ],
+   "correct": 3,
+   "points": 1,
+   "explain": "الصراع بييجي في وسط القصة."
+  },
+  {
+   "position": 12,
+   "type": "mcq",
+   "section": "2. Reading (1): Turtles",
+   "prompt": "How are tortoises and sea turtles alike?",
+   "options": [
+    "Both eat animals.",
+    "Both dig holes for their eggs.",
+    "Both move slowly.",
+    "Both have front legs that are good for digging."
+   ],
+   "correct": 1,
+   "points": 1,
+   "explain": "الاتنين بيحفروا حفرة للبيض.",
+   "passage": "There are about 250 kinds of turtles. Most turtles live near fresh water. They spend part of their time swimming in the water and part of it on land. Not all turtles live this way, though. Land turtles, also known as tortoises, do not swim at all. Sea turtles live nearly their whole lives in salt water.\n\nTortoises are slow and steady. They have short, thick back legs. Their flat front legs are built like shovels and are very good for digging. Tortoises have high, rounded shells, too. Many tortoises can pull their heads, legs, and tails inside shells. They quickly do so at any sign of danger. Their strong shells protect them from animals that might want to eat them.\n\nTurtles have no teeth. Instead they have strong beaks that can cut food like a pair of scissors. Unlike most other turtles, tortoises eat only plants. Tortoises hatch from eggs. The female tortoise digs a hole, lays some eggs, and covers them with dirt. When the baby tortoises hatch, they must dig their way out of the hole. They never know their mother. The largest tortoises can grow to four feet long. They may weigh up to 600 pounds.\n\nSea turtles are like tortoises, they lay their eggs on land. The female turtle comes out of the ocean onto the beach. She digs a hole, lays her eggs, and returns to the sea. When the baby turtles hatch, they head straight for the water. The trip across the beach can be dangerous! Many animals come to the beach to eat the little turtles as they crawl toward the water. After they reach the water, male sea turtles never return to land. Females return only to lay their eggs. Sea turtles can swim very fast. Their front legs are built like paddles. They use them like wings to “fly” through the water. Although most turtles can pull their heads and legs inside their shells, sea turtles cannot. The green sea turtle eats only plants. Other sea turtles eat both plants and animals. The largest of all sea turtles is the leatherback. It can weigh over 1,000 pounds. Its favorite food is jellyfish."
+  },
+  {
+   "position": 13,
+   "type": "mcq",
+   "section": "2. Reading (1): Turtles",
+   "prompt": "How is the tortoise different from the sea turtle?",
+   "options": [
+    "The tortoise has a shell.",
+    "It has no teeth.",
+    "The tortoise hatches from an egg.",
+    "It does not swim."
+   ],
+   "correct": 3,
+   "points": 1,
+   "explain": "القطعة قالت إن السلاحف البرية مش بتعوم.",
+   "passage": "There are about 250 kinds of turtles. Most turtles live near fresh water. They spend part of their time swimming in the water and part of it on land. Not all turtles live this way, though. Land turtles, also known as tortoises, do not swim at all. Sea turtles live nearly their whole lives in salt water.\n\nTortoises are slow and steady. They have short, thick back legs. Their flat front legs are built like shovels and are very good for digging. Tortoises have high, rounded shells, too. Many tortoises can pull their heads, legs, and tails inside shells. They quickly do so at any sign of danger. Their strong shells protect them from animals that might want to eat them.\n\nTurtles have no teeth. Instead they have strong beaks that can cut food like a pair of scissors. Unlike most other turtles, tortoises eat only plants. Tortoises hatch from eggs. The female tortoise digs a hole, lays some eggs, and covers them with dirt. When the baby tortoises hatch, they must dig their way out of the hole. They never know their mother. The largest tortoises can grow to four feet long. They may weigh up to 600 pounds.\n\nSea turtles are like tortoises, they lay their eggs on land. The female turtle comes out of the ocean onto the beach. She digs a hole, lays her eggs, and returns to the sea. When the baby turtles hatch, they head straight for the water. The trip across the beach can be dangerous! Many animals come to the beach to eat the little turtles as they crawl toward the water. After they reach the water, male sea turtles never return to land. Females return only to lay their eggs. Sea turtles can swim very fast. Their front legs are built like paddles. They use them like wings to “fly” through the water. Although most turtles can pull their heads and legs inside their shells, sea turtles cannot. The green sea turtle eats only plants. Other sea turtles eat both plants and animals. The largest of all sea turtles is the leatherback. It can weigh over 1,000 pounds. Its favorite food is jellyfish."
+  },
+  {
+   "position": 14,
+   "type": "mcq",
+   "section": "2. Reading (1): Turtles",
+   "prompt": "Which statement is TRUE?",
+   "options": [
+    "The majority of turtles live near fresh water.",
+    "Tortoises are the largest turtles.",
+    "Most turtles live in the ocean.",
+    "All turtles can pull their heads inside their shells."
+   ],
+   "correct": 0,
+   "points": 1,
+   "explain": "الفقرة الأولى: معظمها بيعيش قرب المياه العذبة.",
+   "passage": "There are about 250 kinds of turtles. Most turtles live near fresh water. They spend part of their time swimming in the water and part of it on land. Not all turtles live this way, though. Land turtles, also known as tortoises, do not swim at all. Sea turtles live nearly their whole lives in salt water.\n\nTortoises are slow and steady. They have short, thick back legs. Their flat front legs are built like shovels and are very good for digging. Tortoises have high, rounded shells, too. Many tortoises can pull their heads, legs, and tails inside shells. They quickly do so at any sign of danger. Their strong shells protect them from animals that might want to eat them.\n\nTurtles have no teeth. Instead they have strong beaks that can cut food like a pair of scissors. Unlike most other turtles, tortoises eat only plants. Tortoises hatch from eggs. The female tortoise digs a hole, lays some eggs, and covers them with dirt. When the baby tortoises hatch, they must dig their way out of the hole. They never know their mother. The largest tortoises can grow to four feet long. They may weigh up to 600 pounds.\n\nSea turtles are like tortoises, they lay their eggs on land. The female turtle comes out of the ocean onto the beach. She digs a hole, lays her eggs, and returns to the sea. When the baby turtles hatch, they head straight for the water. The trip across the beach can be dangerous! Many animals come to the beach to eat the little turtles as they crawl toward the water. After they reach the water, male sea turtles never return to land. Females return only to lay their eggs. Sea turtles can swim very fast. Their front legs are built like paddles. They use them like wings to “fly” through the water. Although most turtles can pull their heads and legs inside their shells, sea turtles cannot. The green sea turtle eats only plants. Other sea turtles eat both plants and animals. The largest of all sea turtles is the leatherback. It can weigh over 1,000 pounds. Its favorite food is jellyfish."
+  },
+  {
+   "position": 15,
+   "type": "mcq",
+   "section": "2. Reading (1): Turtles",
+   "prompt": "“Unlike most other turtles, tortoises eat only plants.” This shows ______.",
+   "options": [
+    "effect",
+    "contrast",
+    "cause",
+    "result"
+   ],
+   "correct": 1,
+   "points": 1,
+   "explain": "Unlike بتعبر عن التناقض.",
+   "passage": "There are about 250 kinds of turtles. Most turtles live near fresh water. They spend part of their time swimming in the water and part of it on land. Not all turtles live this way, though. Land turtles, also known as tortoises, do not swim at all. Sea turtles live nearly their whole lives in salt water.\n\nTortoises are slow and steady. They have short, thick back legs. Their flat front legs are built like shovels and are very good for digging. Tortoises have high, rounded shells, too. Many tortoises can pull their heads, legs, and tails inside shells. They quickly do so at any sign of danger. Their strong shells protect them from animals that might want to eat them.\n\nTurtles have no teeth. Instead they have strong beaks that can cut food like a pair of scissors. Unlike most other turtles, tortoises eat only plants. Tortoises hatch from eggs. The female tortoise digs a hole, lays some eggs, and covers them with dirt. When the baby tortoises hatch, they must dig their way out of the hole. They never know their mother. The largest tortoises can grow to four feet long. They may weigh up to 600 pounds.\n\nSea turtles are like tortoises, they lay their eggs on land. The female turtle comes out of the ocean onto the beach. She digs a hole, lays her eggs, and returns to the sea. When the baby turtles hatch, they head straight for the water. The trip across the beach can be dangerous! Many animals come to the beach to eat the little turtles as they crawl toward the water. After they reach the water, male sea turtles never return to land. Females return only to lay their eggs. Sea turtles can swim very fast. Their front legs are built like paddles. They use them like wings to “fly” through the water. Although most turtles can pull their heads and legs inside their shells, sea turtles cannot. The green sea turtle eats only plants. Other sea turtles eat both plants and animals. The largest of all sea turtles is the leatherback. It can weigh over 1,000 pounds. Its favorite food is jellyfish."
+  },
+  {
+   "position": 16,
+   "type": "mcq",
+   "section": "2. Reading (1): Turtles",
+   "prompt": "Why can sea turtles swim quickly?",
+   "options": [
+    "Their front legs are built like paddles.",
+    "Their legs are very long.",
+    "They have big fins.",
+    "Their back legs are very short."
+   ],
+   "correct": 0,
+   "points": 1,
+   "explain": "رجليها الأمامية زي المجاديف.",
+   "passage": "There are about 250 kinds of turtles. Most turtles live near fresh water. They spend part of their time swimming in the water and part of it on land. Not all turtles live this way, though. Land turtles, also known as tortoises, do not swim at all. Sea turtles live nearly their whole lives in salt water.\n\nTortoises are slow and steady. They have short, thick back legs. Their flat front legs are built like shovels and are very good for digging. Tortoises have high, rounded shells, too. Many tortoises can pull their heads, legs, and tails inside shells. They quickly do so at any sign of danger. Their strong shells protect them from animals that might want to eat them.\n\nTurtles have no teeth. Instead they have strong beaks that can cut food like a pair of scissors. Unlike most other turtles, tortoises eat only plants. Tortoises hatch from eggs. The female tortoise digs a hole, lays some eggs, and covers them with dirt. When the baby tortoises hatch, they must dig their way out of the hole. They never know their mother. The largest tortoises can grow to four feet long. They may weigh up to 600 pounds.\n\nSea turtles are like tortoises, they lay their eggs on land. The female turtle comes out of the ocean onto the beach. She digs a hole, lays her eggs, and returns to the sea. When the baby turtles hatch, they head straight for the water. The trip across the beach can be dangerous! Many animals come to the beach to eat the little turtles as they crawl toward the water. After they reach the water, male sea turtles never return to land. Females return only to lay their eggs. Sea turtles can swim very fast. Their front legs are built like paddles. They use them like wings to “fly” through the water. Although most turtles can pull their heads and legs inside their shells, sea turtles cannot. The green sea turtle eats only plants. Other sea turtles eat both plants and animals. The largest of all sea turtles is the leatherback. It can weigh over 1,000 pounds. Its favorite food is jellyfish."
+  },
+  {
+   "position": 17,
+   "type": "mcq",
+   "section": "2. Reading (1): Turtles",
+   "prompt": "The green sea turtle eats only ______.",
+   "options": [
+    "plants",
+    "animals",
+    "fish",
+    "a, b and c"
+   ],
+   "correct": 0,
+   "points": 1,
+   "explain": "النص قال إنها بتاكل نباتات بس.",
+   "passage": "There are about 250 kinds of turtles. Most turtles live near fresh water. They spend part of their time swimming in the water and part of it on land. Not all turtles live this way, though. Land turtles, also known as tortoises, do not swim at all. Sea turtles live nearly their whole lives in salt water.\n\nTortoises are slow and steady. They have short, thick back legs. Their flat front legs are built like shovels and are very good for digging. Tortoises have high, rounded shells, too. Many tortoises can pull their heads, legs, and tails inside shells. They quickly do so at any sign of danger. Their strong shells protect them from animals that might want to eat them.\n\nTurtles have no teeth. Instead they have strong beaks that can cut food like a pair of scissors. Unlike most other turtles, tortoises eat only plants. Tortoises hatch from eggs. The female tortoise digs a hole, lays some eggs, and covers them with dirt. When the baby tortoises hatch, they must dig their way out of the hole. They never know their mother. The largest tortoises can grow to four feet long. They may weigh up to 600 pounds.\n\nSea turtles are like tortoises, they lay their eggs on land. The female turtle comes out of the ocean onto the beach. She digs a hole, lays her eggs, and returns to the sea. When the baby turtles hatch, they head straight for the water. The trip across the beach can be dangerous! Many animals come to the beach to eat the little turtles as they crawl toward the water. After they reach the water, male sea turtles never return to land. Females return only to lay their eggs. Sea turtles can swim very fast. Their front legs are built like paddles. They use them like wings to “fly” through the water. Although most turtles can pull their heads and legs inside their shells, sea turtles cannot. The green sea turtle eats only plants. Other sea turtles eat both plants and animals. The largest of all sea turtles is the leatherback. It can weigh over 1,000 pounds. Its favorite food is jellyfish."
+  },
+  {
+   "position": 18,
+   "type": "mcq",
+   "section": "2. Reading (1): Turtles",
+   "prompt": "Which one of the following is UNTRUE?",
+   "options": [
+    "Tortoises’ flat front legs are built like shovels.",
+    "Tortoises have high, rounded shells.",
+    "Tortoises have short, thin back legs.",
+    "Tortoises are slow and steady."
+   ],
+   "correct": 2,
+   "points": 1,
+   "explain": "رجليها الخلفية thick مش thin.",
+   "passage": "There are about 250 kinds of turtles. Most turtles live near fresh water. They spend part of their time swimming in the water and part of it on land. Not all turtles live this way, though. Land turtles, also known as tortoises, do not swim at all. Sea turtles live nearly their whole lives in salt water.\n\nTortoises are slow and steady. They have short, thick back legs. Their flat front legs are built like shovels and are very good for digging. Tortoises have high, rounded shells, too. Many tortoises can pull their heads, legs, and tails inside shells. They quickly do so at any sign of danger. Their strong shells protect them from animals that might want to eat them.\n\nTurtles have no teeth. Instead they have strong beaks that can cut food like a pair of scissors. Unlike most other turtles, tortoises eat only plants. Tortoises hatch from eggs. The female tortoise digs a hole, lays some eggs, and covers them with dirt. When the baby tortoises hatch, they must dig their way out of the hole. They never know their mother. The largest tortoises can grow to four feet long. They may weigh up to 600 pounds.\n\nSea turtles are like tortoises, they lay their eggs on land. The female turtle comes out of the ocean onto the beach. She digs a hole, lays her eggs, and returns to the sea. When the baby turtles hatch, they head straight for the water. The trip across the beach can be dangerous! Many animals come to the beach to eat the little turtles as they crawl toward the water. After they reach the water, male sea turtles never return to land. Females return only to lay their eggs. Sea turtles can swim very fast. Their front legs are built like paddles. They use them like wings to “fly” through the water. Although most turtles can pull their heads and legs inside their shells, sea turtles cannot. The green sea turtle eats only plants. Other sea turtles eat both plants and animals. The largest of all sea turtles is the leatherback. It can weigh over 1,000 pounds. Its favorite food is jellyfish."
+  },
+  {
+   "position": 19,
+   "type": "mcq",
+   "section": "2. Reading (1): Turtles",
+   "prompt": "Tortoises’ strong shells ______.",
+   "options": [
+    "protect them from animals",
+    "help them breathe",
+    "protect them from other tortoises",
+    "help them walk easily"
+   ],
+   "correct": 0,
+   "points": 1,
+   "explain": "الدرع بيحميها من الحيوانات.",
+   "passage": "There are about 250 kinds of turtles. Most turtles live near fresh water. They spend part of their time swimming in the water and part of it on land. Not all turtles live this way, though. Land turtles, also known as tortoises, do not swim at all. Sea turtles live nearly their whole lives in salt water.\n\nTortoises are slow and steady. They have short, thick back legs. Their flat front legs are built like shovels and are very good for digging. Tortoises have high, rounded shells, too. Many tortoises can pull their heads, legs, and tails inside shells. They quickly do so at any sign of danger. Their strong shells protect them from animals that might want to eat them.\n\nTurtles have no teeth. Instead they have strong beaks that can cut food like a pair of scissors. Unlike most other turtles, tortoises eat only plants. Tortoises hatch from eggs. The female tortoise digs a hole, lays some eggs, and covers them with dirt. When the baby tortoises hatch, they must dig their way out of the hole. They never know their mother. The largest tortoises can grow to four feet long. They may weigh up to 600 pounds.\n\nSea turtles are like tortoises, they lay their eggs on land. The female turtle comes out of the ocean onto the beach. She digs a hole, lays her eggs, and returns to the sea. When the baby turtles hatch, they head straight for the water. The trip across the beach can be dangerous! Many animals come to the beach to eat the little turtles as they crawl toward the water. After they reach the water, male sea turtles never return to land. Females return only to lay their eggs. Sea turtles can swim very fast. Their front legs are built like paddles. They use them like wings to “fly” through the water. Although most turtles can pull their heads and legs inside their shells, sea turtles cannot. The green sea turtle eats only plants. Other sea turtles eat both plants and animals. The largest of all sea turtles is the leatherback. It can weigh over 1,000 pounds. Its favorite food is jellyfish."
+  },
+  {
+   "position": 20,
+   "type": "mcq",
+   "section": "3. Reading (2): Freud",
+   "prompt": "What would be the most suitable title for the passage?",
+   "options": [
+    "Id, Ego, and Superego",
+    "Psychoanalysis in Austria",
+    "The Famous Ideas of Freud",
+    "Freud’s Psychology of Shy People"
+   ],
+   "correct": 2,
+   "points": 1,
+   "explain": "القطعة كلها عن أفكار فرويد.",
+   "passage": "Sigmund Freud was a well-known psychologist who was born in Austria in 1856. He is famous because he came up with psychoanalysis. Psychoanalysis is a certain way of helping a patient with a troubled mind. Freud believed that people have many thoughts and ideas deep inside, but they are taught to ignore them over time.\n\nPsychoanalysts help people by searching for their secret ideas. They will ask the patient many questions about their dreams, desires, and childhood. Then they will try to find out what all of this means.\n\nFreud believed that a person’s personality was not caused by genetics, but was formed by things that happened to the person as a child. For example, if a grown woman is very shy, Freud would say that something happened when she was a child that made her that way. He believed that the way parents and siblings treated a child affected them as adults.\n\nAccording to Freud, each person’s mind has three parts: the id, ego, and superego. The id is the part of the mind that only wants pleasure and cannot think about bad consequences. The superego is a person’s sense of doing what they are supposed to do. The ego is the part of the mind that balances the id and the superego. Freud believed that if these parts of the mind were explored, a person could be cured of their psychological sickness."
+  },
+  {
+   "position": 21,
+   "type": "mcq",
+   "section": "3. Reading (2): Freud",
+   "prompt": "Psychoanalysis is a way of ______.",
+   "options": [
+    "theory",
+    "treatment",
+    "agreement",
+    "attachment"
+   ],
+   "correct": 1,
+   "points": 1,
+   "explain": "هو طريقة لمساعدة المريض، يعني علاج.",
+   "passage": "Sigmund Freud was a well-known psychologist who was born in Austria in 1856. He is famous because he came up with psychoanalysis. Psychoanalysis is a certain way of helping a patient with a troubled mind. Freud believed that people have many thoughts and ideas deep inside, but they are taught to ignore them over time.\n\nPsychoanalysts help people by searching for their secret ideas. They will ask the patient many questions about their dreams, desires, and childhood. Then they will try to find out what all of this means.\n\nFreud believed that a person’s personality was not caused by genetics, but was formed by things that happened to the person as a child. For example, if a grown woman is very shy, Freud would say that something happened when she was a child that made her that way. He believed that the way parents and siblings treated a child affected them as adults.\n\nAccording to Freud, each person’s mind has three parts: the id, ego, and superego. The id is the part of the mind that only wants pleasure and cannot think about bad consequences. The superego is a person’s sense of doing what they are supposed to do. The ego is the part of the mind that balances the id and the superego. Freud believed that if these parts of the mind were explored, a person could be cured of their psychological sickness."
+  },
+  {
+   "position": 22,
+   "type": "mcq",
+   "section": "3. Reading (2): Freud",
+   "prompt": "What did Freud believe about people’s personalities?",
+   "options": [
+    "They aren’t very useful.",
+    "They are based on individuals’ genetics.",
+    "They are sometimes different by country.",
+    "They are the result of childhood experiences."
+   ],
+   "correct": 3,
+   "points": 1,
+   "explain": "الشخصية بتتكون من أحداث الطفولة.",
+   "passage": "Sigmund Freud was a well-known psychologist who was born in Austria in 1856. He is famous because he came up with psychoanalysis. Psychoanalysis is a certain way of helping a patient with a troubled mind. Freud believed that people have many thoughts and ideas deep inside, but they are taught to ignore them over time.\n\nPsychoanalysts help people by searching for their secret ideas. They will ask the patient many questions about their dreams, desires, and childhood. Then they will try to find out what all of this means.\n\nFreud believed that a person’s personality was not caused by genetics, but was formed by things that happened to the person as a child. For example, if a grown woman is very shy, Freud would say that something happened when she was a child that made her that way. He believed that the way parents and siblings treated a child affected them as adults.\n\nAccording to Freud, each person’s mind has three parts: the id, ego, and superego. The id is the part of the mind that only wants pleasure and cannot think about bad consequences. The superego is a person’s sense of doing what they are supposed to do. The ego is the part of the mind that balances the id and the superego. Freud believed that if these parts of the mind were explored, a person could be cured of their psychological sickness."
+  },
+  {
+   "position": 23,
+   "type": "mcq",
+   "section": "3. Reading (2): Freud",
+   "prompt": "The word “grown” (a grown woman) is closest in meaning to ______.",
+   "options": [
+    "large",
+    "mature",
+    "special",
+    "attractive"
+   ],
+   "correct": 1,
+   "points": 1,
+   "explain": "grown يعني ناضجة.",
+   "passage": "Sigmund Freud was a well-known psychologist who was born in Austria in 1856. He is famous because he came up with psychoanalysis. Psychoanalysis is a certain way of helping a patient with a troubled mind. Freud believed that people have many thoughts and ideas deep inside, but they are taught to ignore them over time.\n\nPsychoanalysts help people by searching for their secret ideas. They will ask the patient many questions about their dreams, desires, and childhood. Then they will try to find out what all of this means.\n\nFreud believed that a person’s personality was not caused by genetics, but was formed by things that happened to the person as a child. For example, if a grown woman is very shy, Freud would say that something happened when she was a child that made her that way. He believed that the way parents and siblings treated a child affected them as adults.\n\nAccording to Freud, each person’s mind has three parts: the id, ego, and superego. The id is the part of the mind that only wants pleasure and cannot think about bad consequences. The superego is a person’s sense of doing what they are supposed to do. The ego is the part of the mind that balances the id and the superego. Freud believed that if these parts of the mind were explored, a person could be cured of their psychological sickness."
+  },
+  {
+   "position": 24,
+   "type": "mcq",
+   "section": "3. Reading (2): Freud",
+   "prompt": "All of the following are true about Freud EXCEPT ______.",
+   "options": [
+    "he had a very powerful id",
+    "he had ideas about personality",
+    "he was born in 1856 in Austria",
+    "he came up with the id, ego, and superego"
+   ],
+   "correct": 0,
+   "points": 1,
+   "explain": "النص ما قالش حاجة عن الـ id بتاع فرويد نفسه.",
+   "passage": "Sigmund Freud was a well-known psychologist who was born in Austria in 1856. He is famous because he came up with psychoanalysis. Psychoanalysis is a certain way of helping a patient with a troubled mind. Freud believed that people have many thoughts and ideas deep inside, but they are taught to ignore them over time.\n\nPsychoanalysts help people by searching for their secret ideas. They will ask the patient many questions about their dreams, desires, and childhood. Then they will try to find out what all of this means.\n\nFreud believed that a person’s personality was not caused by genetics, but was formed by things that happened to the person as a child. For example, if a grown woman is very shy, Freud would say that something happened when she was a child that made her that way. He believed that the way parents and siblings treated a child affected them as adults.\n\nAccording to Freud, each person’s mind has three parts: the id, ego, and superego. The id is the part of the mind that only wants pleasure and cannot think about bad consequences. The superego is a person’s sense of doing what they are supposed to do. The ego is the part of the mind that balances the id and the superego. Freud believed that if these parts of the mind were explored, a person could be cured of their psychological sickness."
+  },
+  {
+   "position": 25,
+   "type": "mcq",
+   "section": "3. Reading (2): Freud",
+   "prompt": "What does the superego do for a person?",
+   "options": [
+    "Make their personality",
+    "Balance their id and ego",
+    "Try to find them pleasure",
+    "Tell them what is right and wrong"
+   ],
+   "correct": 3,
+   "points": 1,
+   "explain": "هو إحساس الإنسان بالصح اللي المفروض يعمله.",
+   "passage": "Sigmund Freud was a well-known psychologist who was born in Austria in 1856. He is famous because he came up with psychoanalysis. Psychoanalysis is a certain way of helping a patient with a troubled mind. Freud believed that people have many thoughts and ideas deep inside, but they are taught to ignore them over time.\n\nPsychoanalysts help people by searching for their secret ideas. They will ask the patient many questions about their dreams, desires, and childhood. Then they will try to find out what all of this means.\n\nFreud believed that a person’s personality was not caused by genetics, but was formed by things that happened to the person as a child. For example, if a grown woman is very shy, Freud would say that something happened when she was a child that made her that way. He believed that the way parents and siblings treated a child affected them as adults.\n\nAccording to Freud, each person’s mind has three parts: the id, ego, and superego. The id is the part of the mind that only wants pleasure and cannot think about bad consequences. The superego is a person’s sense of doing what they are supposed to do. The ego is the part of the mind that balances the id and the superego. Freud believed that if these parts of the mind were explored, a person could be cured of their psychological sickness."
+  },
+  {
+   "position": 26,
+   "type": "mcq",
+   "section": "3. Reading (2): Freud",
+   "prompt": "What was probably true about Freud?",
+   "options": [
+    "He wrote many books.",
+    "He enjoyed doing surgery.",
+    "He liked to spend time with doctors.",
+    "He believed parents influence a child."
+   ],
+   "correct": 3,
+   "points": 1,
+   "explain": "قال إن معاملة الأهل بتأثر على الطفل.",
+   "passage": "Sigmund Freud was a well-known psychologist who was born in Austria in 1856. He is famous because he came up with psychoanalysis. Psychoanalysis is a certain way of helping a patient with a troubled mind. Freud believed that people have many thoughts and ideas deep inside, but they are taught to ignore them over time.\n\nPsychoanalysts help people by searching for their secret ideas. They will ask the patient many questions about their dreams, desires, and childhood. Then they will try to find out what all of this means.\n\nFreud believed that a person’s personality was not caused by genetics, but was formed by things that happened to the person as a child. For example, if a grown woman is very shy, Freud would say that something happened when she was a child that made her that way. He believed that the way parents and siblings treated a child affected them as adults.\n\nAccording to Freud, each person’s mind has three parts: the id, ego, and superego. The id is the part of the mind that only wants pleasure and cannot think about bad consequences. The superego is a person’s sense of doing what they are supposed to do. The ego is the part of the mind that balances the id and the superego. Freud believed that if these parts of the mind were explored, a person could be cured of their psychological sickness."
+  },
+  {
+   "position": 27,
+   "type": "mcq",
+   "section": "3. Reading (2): Freud",
+   "prompt": "The part of mind that only wants pleasures is the ______.",
+   "options": [
+    "id",
+    "ego",
+    "superego",
+    "eco"
+   ],
+   "correct": 0,
+   "points": 1,
+   "explain": "الـ id بيدور على المتعة بس.",
+   "passage": "Sigmund Freud was a well-known psychologist who was born in Austria in 1856. He is famous because he came up with psychoanalysis. Psychoanalysis is a certain way of helping a patient with a troubled mind. Freud believed that people have many thoughts and ideas deep inside, but they are taught to ignore them over time.\n\nPsychoanalysts help people by searching for their secret ideas. They will ask the patient many questions about their dreams, desires, and childhood. Then they will try to find out what all of this means.\n\nFreud believed that a person’s personality was not caused by genetics, but was formed by things that happened to the person as a child. For example, if a grown woman is very shy, Freud would say that something happened when she was a child that made her that way. He believed that the way parents and siblings treated a child affected them as adults.\n\nAccording to Freud, each person’s mind has three parts: the id, ego, and superego. The id is the part of the mind that only wants pleasure and cannot think about bad consequences. The superego is a person’s sense of doing what they are supposed to do. The ego is the part of the mind that balances the id and the superego. Freud believed that if these parts of the mind were explored, a person could be cured of their psychological sickness."
+  },
+  {
+   "position": 28,
+   "type": "mcq",
+   "section": "4. Language",
+   "prompt": "Choose the sentence that contains a compound adjective.",
+   "options": [
+    "This is a widely used procedure.",
+    "They ate his woolen socks.",
+    "That was really generous of you.",
+    "She is very nervous at the moment."
+   ],
+   "correct": 0,
+   "points": 2,
+   "explain": "widely used صفة مركبة من ظرف + اسم مفعول."
+  },
+  {
+   "position": 29,
+   "type": "mcq",
+   "section": "4. Language",
+   "prompt": "He ate a ______ sandwich for lunch.",
+   "options": [
+    "12-inches",
+    "12-inch",
+    "12 inches",
+    "12 inch"
+   ],
+   "correct": 1,
+   "points": 2,
+   "explain": "في الصفة المركبة الاسم مفرد وبشرطة."
+  },
+  {
+   "position": 30,
+   "type": "mcq",
+   "section": "4. Language",
+   "prompt": "Dr. Magdi Yacoub is ______ about heart transplant.",
+   "options": [
+    "extreme knowledge",
+    "extreme knowledgeable",
+    "extremely knowledge",
+    "extremely knowledgeable"
+   ],
+   "correct": 3,
+   "points": 2,
+   "explain": "ظرف + صفة."
+  },
+  {
+   "position": 31,
+   "type": "mcq",
+   "section": "4. Language",
+   "prompt": "It is ______ that being bilingual can improve some brain functions.",
+   "options": [
+    "a well known fact",
+    "a fact well known",
+    "well-known fact",
+    "a well-known fact"
+   ],
+   "correct": 3,
+   "points": 2,
+   "explain": "محتاجين a، والصفة المركبة بشرطة."
+  },
+  {
+   "position": 32,
+   "type": "mcq",
+   "section": "4. Language",
+   "prompt": "Australia is a/an ______ country.",
+   "options": [
+    "spoken-English",
+    "English-spoken",
+    "English-speaking",
+    "speaking-English"
+   ],
+   "correct": 2,
+   "points": 2,
+   "explain": "البلد بيتكلم إنجليزي: English-speaking."
+  },
+  {
+   "position": 33,
+   "type": "mcq",
+   "section": "4. Language",
+   "prompt": "I got a 300-______ tool for two hundred dollars.",
+   "options": [
+    "dollars’",
+    "dollar",
+    "dollars",
+    "dollar’s"
+   ],
+   "correct": 1,
+   "points": 2,
+   "explain": "الاسم في الصفة المركبة مفرد."
+  },
+  {
+   "position": 34,
+   "type": "mcq",
+   "section": "4. Language",
+   "prompt": "This job has to be finished over a three-______ period.",
+   "options": [
+    "month",
+    "months",
+    "month’s",
+    "months’"
+   ],
+   "correct": 0,
+   "points": 2,
+   "explain": "three-month مفرد."
+  },
+  {
+   "position": 35,
+   "type": "mcq",
+   "section": "4. Language",
+   "prompt": "The battery in my phone is ______, so it rarely needs to be charged.",
+   "options": [
+    "lasting-long",
+    "long-lasting",
+    "lasts long",
+    "long-last"
+   ],
+   "correct": 1,
+   "points": 2,
+   "explain": "long-lasting يعني بيعيش مدة طويلة."
+  },
+  {
+   "position": 36,
+   "type": "mcq",
+   "section": "5. Translation",
+   "prompt": "People in the countryside enjoy the fresh country air and the beauty of nature.",
+   "options": [
+    "يستمتع الريف بالناس وبالهواء النقي وجمال الطبيعة.",
+    "يستمتع الناس في الريف بهواء الريف النقي وجمال الطبيعة.",
+    "يستمتع الناس بالريف وبالهواء النقي وجمال الطبيعة.",
+    "يستمتع الناس في الريف بهواء الطبيعة النقي وبالجمال."
+   ],
+   "correct": 1,
+   "points": 2,
+   "explain": "نقلت in the countryside و country air صح."
+  },
+  {
+   "position": 37,
+   "type": "mcq",
+   "section": "5. Translation",
+   "prompt": "Egypt would be a much happier place to live in if she could solve the over-population problem.",
+   "options": [
+    "سيصبح العيش في مصر أكثر مكان سعادة إذا استطاعت أن تحل مشكلة الزيادة السكانية.",
+    "ستصبح مصر مكان أكثر سعادة إذا استطاعت العيش فيه وأن تحل مشكلة الزيادة السكانية.",
+    "ستصبح مصر مكان أكثر سعادة للعيش فيه إذا استطاعت أن تحل مشكلة الزيادة السكانية.",
+    "ستصبح مصر مكان أكثر عيشًا للسعادة القصوى إذا استطاعت أن تحل مشكلة الزيادة السكانية."
+   ],
+   "correct": 2,
+   "points": 2,
+   "explain": "happier place to live in = مكان أكثر سعادة للعيش فيه."
+  },
+  {
+   "position": 38,
+   "type": "mcq",
+   "section": "5. Translation",
+   "prompt": "النوم أحد الوسائل التي تستطيع بها أجسادنا وعقولنا أن تجدد طاقاتها.",
+   "options": [
+    "Sleep is one of the way through which our bodies and minds renew their energy.",
+    "Sleep is one of the ways at which our bodies and minds renew their energy.",
+    "Sleep is one of the ways through which our bodies and minds renew their energy.",
+    "Sleep is one of the ways through our bodies and minds renew their energy."
+   ],
+   "correct": 2,
+   "points": 2,
+   "explain": "one of the ways (جمع) through which."
+  },
+  {
+   "position": 39,
+   "type": "mcq",
+   "section": "5. Translation",
+   "prompt": "العلاقة بين الوالدين داخل الأسرة تؤثر بشكل كبير على سعادة الأطفال.",
+   "options": [
+    "The relationship between parents inside the family effects the happiness of children greatly.",
+    "The relationship between parents inside the family affects the happiness of children great.",
+    "The relationship between parents’ inside the family affects the happiness of children greatly.",
+    "The relationship between parents inside the family affects the happiness of children greatly."
+   ],
+   "correct": 3,
+   "points": 2,
+   "explain": "الفعل affects، والظرف greatly، و parents من غير apostrophe."
+  },
+  {
+   "position": 40,
+   "type": "essay",
+   "section": "6. The Count of Monte Cristo",
+   "prompt": "What does Edmond’s survival in prison show about his inner strength?",
+   "minWords": 15,
+   "points": 2,
+   "auto": true,
+   "model": "It shows that he is patient, strong and determined, and that he never loses hope despite his suffering.",
+   "explain": "بقاؤه بيدل على الصبر والإرادة والأمل.",
+   "kw": [
+    "strong|strength",
+    "patien|endur|bear",
+    "determin|will|brave|courage",
+    "hope|never give|surviv|suffer"
+   ]
+  },
+  {
+   "position": 41,
+   "type": "essay",
+   "section": "6. The Count of Monte Cristo",
+   "prompt": "“Perhaps it is better to die.” Was Edmond right to think so in the prison? Why?",
+   "minWords": 15,
+   "points": 2,
+   "auto": true,
+   "model": "No, he was not right, because there is always hope; later he met Faria, learned a lot and escaped to get his freedom.",
+   "explain": "ما كانش صح، لأنه بعدها قابل فاريا واتعلم وهرب.",
+   "kw": [
+    "no|not right|wrong",
+    "hope|patien",
+    "faria|friend|priest",
+    "escap|free|learn"
+   ]
+  },
+  {
+   "position": 42,
+   "type": "essay",
+   "section": "7. Writing",
+   "prompt": "Write a six-line body paragraph of an essay about:\n“How to protect endangered whales?”",
+   "minWords": 60,
+   "points": 5,
+   "auto": true,
+   "explain": "جملة رئيسية، وبعدها طرق الحماية بأمثلة، وجملة ختام."
+  }
+ ]
+}

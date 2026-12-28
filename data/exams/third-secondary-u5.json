@@ -1,0 +1,655 @@
+{
+ "slug": "third-secondary-u5",
+ "title": "Third Secondary · Test on Unit 5",
+ "subtitle": "Unit 5",
+ "durationMinutes": 90,
+ "maxAttempts": 1,
+ "windowDays": 5,
+ "questions": [
+  {
+   "position": 1,
+   "type": "mcq",
+   "section": "1. Vocabulary",
+   "prompt": "That company specializes in road construction. An antonym for “construction” is ______.",
+   "options": [
+    "building",
+    "ruin",
+    "manufacture",
+    "structure"
+   ],
+   "correct": 1,
+   "points": 1,
+   "explain": "construction بناء، وعكسها ruin (هدم)."
+  },
+  {
+   "position": 2,
+   "type": "mcq",
+   "section": "1. Vocabulary",
+   "prompt": "The patient made a rapid recovery after the operation. An antonym for “rapid” is ______.",
+   "options": [
+    "delayed",
+    "hasty",
+    "speedy",
+    "fast"
+   ],
+   "correct": 0,
+   "points": 1,
+   "explain": "باقي الاختيارات معناها سريع."
+  },
+  {
+   "position": 3,
+   "type": "mcq",
+   "section": "1. Vocabulary",
+   "prompt": "In today’s fast-changing world, mental ______ is more important than ever.",
+   "options": [
+    "fragility",
+    "delicacy",
+    "atmosphere",
+    "flexibility"
+   ],
+   "correct": 3,
+   "points": 1,
+   "explain": "mental flexibility يعني المرونة الذهنية."
+  },
+  {
+   "position": 4,
+   "type": "mcq",
+   "section": "1. Vocabulary",
+   "prompt": "Having digital ______ helps people find reliable information online.",
+   "options": [
+    "illiteracy",
+    "literally",
+    "literal",
+    "literacy"
+   ],
+   "correct": 3,
+   "points": 1,
+   "explain": "digital literacy يعني الثقافة الرقمية."
+  },
+  {
+   "position": 5,
+   "type": "mcq",
+   "section": "1. Vocabulary",
+   "prompt": "This writer’s ideas are ______ and easy to follow.",
+   "options": [
+    "connected",
+    "disconnected",
+    "delayed",
+    "indirect"
+   ],
+   "correct": 0,
+   "points": 1,
+   "explain": "الأفكار المترابطة سهل تتابعها."
+  },
+  {
+   "position": 6,
+   "type": "mcq",
+   "section": "1. Vocabulary",
+   "prompt": "Many athletes from around the world ______ in the last Olympic Games.",
+   "options": [
+    "took place",
+    "participated",
+    "calculated",
+    "estimated"
+   ],
+   "correct": 1,
+   "points": 1,
+   "explain": "participate in يعني يشارك في."
+  },
+  {
+   "position": 7,
+   "type": "mcq",
+   "section": "1. Vocabulary",
+   "prompt": "The teacher nodded in ______ to the student’s question.",
+   "options": [
+    "responsive",
+    "respond",
+    "responder",
+    "response"
+   ],
+   "correct": 3,
+   "points": 1,
+   "explain": "التعبير in response to."
+  },
+  {
+   "position": 8,
+   "type": "mcq",
+   "section": "1. Vocabulary",
+   "prompt": "The movie trailer did not ______ the real spirit of the story.",
+   "options": [
+    "captive",
+    "captain",
+    "chant",
+    "capture"
+   ],
+   "correct": 3,
+   "points": 1,
+   "explain": "capture the spirit يعني يعبر عن روح الشيء."
+  },
+  {
+   "position": 9,
+   "type": "mcq",
+   "section": "1. Vocabulary",
+   "prompt": "The doctor ______ the patient’s health after months of treatment.",
+   "options": [
+    "stored",
+    "resorted",
+    "restored",
+    "reset"
+   ],
+   "correct": 2,
+   "points": 1,
+   "explain": "restore health يعني يرجّع الصحة."
+  },
+  {
+   "position": 10,
+   "type": "mcq",
+   "section": "1. Vocabulary",
+   "prompt": "______ writing is a type of writing that tells a story.",
+   "options": [
+    "Persuasive",
+    "Argumentative",
+    "Descriptive",
+    "Narrative"
+   ],
+   "correct": 3,
+   "points": 1,
+   "explain": "الكتابة السردية بتحكي قصة."
+  },
+  {
+   "position": 11,
+   "type": "mcq",
+   "section": "1. Vocabulary",
+   "prompt": "Imagined narrative writing is called ______.",
+   "options": [
+    "fiction",
+    "reality",
+    "truth",
+    "wonder"
+   ],
+   "correct": 0,
+   "points": 1,
+   "explain": "القصص الخيالية اسمها fiction."
+  },
+  {
+   "position": 12,
+   "type": "mcq",
+   "section": "2. Reading (1): Hair",
+   "prompt": "What is the meaning of the term “hibernates”, when referring to hair?",
+   "options": [
+    "Hair goes through several colors.",
+    "Hair sleeps every night.",
+    "Hair grows in cycles and then enters a resting phase.",
+    "Hair falls out and leaves you bald."
+   ],
+   "correct": 2,
+   "points": 1,
+   "explain": "الشعر بينمو في دورات وبعدين بيرتاح.",
+   "passage": "The hair on your head, arms, and any other place on your body is dead protein pushed through the skin by hair follicles. There are about five million hair follicles throughout the human body. You have approximately 120,000 follicles on your head. You have about 108,000 hairs on your head at any one time. If your hair averages two inches in length, you have 18,000 feet of hair on your head. If the hair on your head averages five inches long, you have about 45,000 feet of hair on your head. The average hair on your head grows about half an inch a month, and it grows fastest in the morning. You lose about seventy hairs a day. Your body will produce about one hundred feet of dead protein in a day and seven miles of hair in a year.\n\nHair hibernates. It grows in cycles. On the scalp, each hair grows continuously for three to five years and then enters a resting phase of about three months or so. The hair is shed but not replaced immediately. After another resting phase of several months, the follicle produces a new hair. You don’t have to worry too much though. About 90 percent of the scalp is in the growing phase at all times. Eyebrow hairs stay short because their growing phase only lasts ten weeks. Eyelashes are replaced about every three months. You will grow about six hundred complete eyelashes in a lifetime. So brush your hair and enjoy it!"
+  },
+  {
+   "position": 13,
+   "type": "mcq",
+   "section": "2. Reading (1): Hair",
+   "prompt": "How often are eyelashes replaced?",
+   "options": [
+    "Every ten weeks",
+    "Every three to five years",
+    "Every six months",
+    "Every three months"
+   ],
+   "correct": 3,
+   "points": 1,
+   "explain": "الرموش بتتغير كل 3 شهور.",
+   "passage": "The hair on your head, arms, and any other place on your body is dead protein pushed through the skin by hair follicles. There are about five million hair follicles throughout the human body. You have approximately 120,000 follicles on your head. You have about 108,000 hairs on your head at any one time. If your hair averages two inches in length, you have 18,000 feet of hair on your head. If the hair on your head averages five inches long, you have about 45,000 feet of hair on your head. The average hair on your head grows about half an inch a month, and it grows fastest in the morning. You lose about seventy hairs a day. Your body will produce about one hundred feet of dead protein in a day and seven miles of hair in a year.\n\nHair hibernates. It grows in cycles. On the scalp, each hair grows continuously for three to five years and then enters a resting phase of about three months or so. The hair is shed but not replaced immediately. After another resting phase of several months, the follicle produces a new hair. You don’t have to worry too much though. About 90 percent of the scalp is in the growing phase at all times. Eyebrow hairs stay short because their growing phase only lasts ten weeks. Eyelashes are replaced about every three months. You will grow about six hundred complete eyelashes in a lifetime. So brush your hair and enjoy it!"
+  },
+  {
+   "position": 14,
+   "type": "mcq",
+   "section": "2. Reading (1): Hair",
+   "prompt": "What is the author’s purpose in writing the passage?",
+   "options": [
+    "To encourage you to care for your hair",
+    "To entertain the reader",
+    "To inform the reader",
+    "To change your mind"
+   ],
+   "correct": 2,
+   "points": 1,
+   "explain": "القطعة بتقدم معلومات.",
+   "passage": "The hair on your head, arms, and any other place on your body is dead protein pushed through the skin by hair follicles. There are about five million hair follicles throughout the human body. You have approximately 120,000 follicles on your head. You have about 108,000 hairs on your head at any one time. If your hair averages two inches in length, you have 18,000 feet of hair on your head. If the hair on your head averages five inches long, you have about 45,000 feet of hair on your head. The average hair on your head grows about half an inch a month, and it grows fastest in the morning. You lose about seventy hairs a day. Your body will produce about one hundred feet of dead protein in a day and seven miles of hair in a year.\n\nHair hibernates. It grows in cycles. On the scalp, each hair grows continuously for three to five years and then enters a resting phase of about three months or so. The hair is shed but not replaced immediately. After another resting phase of several months, the follicle produces a new hair. You don’t have to worry too much though. About 90 percent of the scalp is in the growing phase at all times. Eyebrow hairs stay short because their growing phase only lasts ten weeks. Eyelashes are replaced about every three months. You will grow about six hundred complete eyelashes in a lifetime. So brush your hair and enjoy it!"
+  },
+  {
+   "position": 15,
+   "type": "mcq",
+   "section": "2. Reading (1): Hair",
+   "prompt": "What can you infer about your own hair from the passage?",
+   "options": [
+    "Some of the hair follicles are in a resting phase right now.",
+    "Hair grows at different rates in different parts of the body.",
+    "Red hair grows faster than black hair.",
+    "Both A and B."
+   ],
+   "correct": 3,
+   "points": 1,
+   "explain": "فيه بصيلات في مرحلة راحة، ومراحل النمو بتختلف من مكان للتاني.",
+   "passage": "The hair on your head, arms, and any other place on your body is dead protein pushed through the skin by hair follicles. There are about five million hair follicles throughout the human body. You have approximately 120,000 follicles on your head. You have about 108,000 hairs on your head at any one time. If your hair averages two inches in length, you have 18,000 feet of hair on your head. If the hair on your head averages five inches long, you have about 45,000 feet of hair on your head. The average hair on your head grows about half an inch a month, and it grows fastest in the morning. You lose about seventy hairs a day. Your body will produce about one hundred feet of dead protein in a day and seven miles of hair in a year.\n\nHair hibernates. It grows in cycles. On the scalp, each hair grows continuously for three to five years and then enters a resting phase of about three months or so. The hair is shed but not replaced immediately. After another resting phase of several months, the follicle produces a new hair. You don’t have to worry too much though. About 90 percent of the scalp is in the growing phase at all times. Eyebrow hairs stay short because their growing phase only lasts ten weeks. Eyelashes are replaced about every three months. You will grow about six hundred complete eyelashes in a lifetime. So brush your hair and enjoy it!"
+  },
+  {
+   "position": 16,
+   "type": "mcq",
+   "section": "2. Reading (1): Hair",
+   "prompt": "The best title for the passage could be ______.",
+   "options": [
+    "Your body is alive",
+    "Your eyes are good",
+    "Kill your hair",
+    "Your hair is dead"
+   ],
+   "correct": 3,
+   "points": 1,
+   "explain": "أول جملة: الشعر بروتين ميت.",
+   "passage": "The hair on your head, arms, and any other place on your body is dead protein pushed through the skin by hair follicles. There are about five million hair follicles throughout the human body. You have approximately 120,000 follicles on your head. You have about 108,000 hairs on your head at any one time. If your hair averages two inches in length, you have 18,000 feet of hair on your head. If the hair on your head averages five inches long, you have about 45,000 feet of hair on your head. The average hair on your head grows about half an inch a month, and it grows fastest in the morning. You lose about seventy hairs a day. Your body will produce about one hundred feet of dead protein in a day and seven miles of hair in a year.\n\nHair hibernates. It grows in cycles. On the scalp, each hair grows continuously for three to five years and then enters a resting phase of about three months or so. The hair is shed but not replaced immediately. After another resting phase of several months, the follicle produces a new hair. You don’t have to worry too much though. About 90 percent of the scalp is in the growing phase at all times. Eyebrow hairs stay short because their growing phase only lasts ten weeks. Eyelashes are replaced about every three months. You will grow about six hundred complete eyelashes in a lifetime. So brush your hair and enjoy it!"
+  },
+  {
+   "position": 17,
+   "type": "mcq",
+   "section": "2. Reading (1): Hair",
+   "prompt": "How many years does each hair grow?",
+   "options": [
+    "two to three",
+    "three to five",
+    "four to six",
+    "five to seven"
+   ],
+   "correct": 1,
+   "points": 1,
+   "explain": "من 3 لـ 5 سنين.",
+   "passage": "The hair on your head, arms, and any other place on your body is dead protein pushed through the skin by hair follicles. There are about five million hair follicles throughout the human body. You have approximately 120,000 follicles on your head. You have about 108,000 hairs on your head at any one time. If your hair averages two inches in length, you have 18,000 feet of hair on your head. If the hair on your head averages five inches long, you have about 45,000 feet of hair on your head. The average hair on your head grows about half an inch a month, and it grows fastest in the morning. You lose about seventy hairs a day. Your body will produce about one hundred feet of dead protein in a day and seven miles of hair in a year.\n\nHair hibernates. It grows in cycles. On the scalp, each hair grows continuously for three to five years and then enters a resting phase of about three months or so. The hair is shed but not replaced immediately. After another resting phase of several months, the follicle produces a new hair. You don’t have to worry too much though. About 90 percent of the scalp is in the growing phase at all times. Eyebrow hairs stay short because their growing phase only lasts ten weeks. Eyelashes are replaced about every three months. You will grow about six hundred complete eyelashes in a lifetime. So brush your hair and enjoy it!"
+  },
+  {
+   "position": 18,
+   "type": "mcq",
+   "section": "2. Reading (1): Hair",
+   "prompt": "In “and it grows fastest in the morning”, the pronoun “it” refers to ______.",
+   "options": [
+    "head hair",
+    "leg hair",
+    "arm hair",
+    "hand hair"
+   ],
+   "correct": 0,
+   "points": 1,
+   "explain": "الكلام عن متوسط شعرة الرأس.",
+   "passage": "The hair on your head, arms, and any other place on your body is dead protein pushed through the skin by hair follicles. There are about five million hair follicles throughout the human body. You have approximately 120,000 follicles on your head. You have about 108,000 hairs on your head at any one time. If your hair averages two inches in length, you have 18,000 feet of hair on your head. If the hair on your head averages five inches long, you have about 45,000 feet of hair on your head. The average hair on your head grows about half an inch a month, and it grows fastest in the morning. You lose about seventy hairs a day. Your body will produce about one hundred feet of dead protein in a day and seven miles of hair in a year.\n\nHair hibernates. It grows in cycles. On the scalp, each hair grows continuously for three to five years and then enters a resting phase of about three months or so. The hair is shed but not replaced immediately. After another resting phase of several months, the follicle produces a new hair. You don’t have to worry too much though. About 90 percent of the scalp is in the growing phase at all times. Eyebrow hairs stay short because their growing phase only lasts ten weeks. Eyelashes are replaced about every three months. You will grow about six hundred complete eyelashes in a lifetime. So brush your hair and enjoy it!"
+  },
+  {
+   "position": 19,
+   "type": "mcq",
+   "section": "2. Reading (1): Hair",
+   "prompt": "If your hair averages four inches in length, you have ______ feet of hair on your head.",
+   "options": [
+    "18,000",
+    "28,000",
+    "32,000",
+    "36,000"
+   ],
+   "correct": 3,
+   "points": 1,
+   "explain": "2 بوصة = 18,000، يبقى 4 بوصة = 36,000.",
+   "passage": "The hair on your head, arms, and any other place on your body is dead protein pushed through the skin by hair follicles. There are about five million hair follicles throughout the human body. You have approximately 120,000 follicles on your head. You have about 108,000 hairs on your head at any one time. If your hair averages two inches in length, you have 18,000 feet of hair on your head. If the hair on your head averages five inches long, you have about 45,000 feet of hair on your head. The average hair on your head grows about half an inch a month, and it grows fastest in the morning. You lose about seventy hairs a day. Your body will produce about one hundred feet of dead protein in a day and seven miles of hair in a year.\n\nHair hibernates. It grows in cycles. On the scalp, each hair grows continuously for three to five years and then enters a resting phase of about three months or so. The hair is shed but not replaced immediately. After another resting phase of several months, the follicle produces a new hair. You don’t have to worry too much though. About 90 percent of the scalp is in the growing phase at all times. Eyebrow hairs stay short because their growing phase only lasts ten weeks. Eyelashes are replaced about every three months. You will grow about six hundred complete eyelashes in a lifetime. So brush your hair and enjoy it!"
+  },
+  {
+   "position": 20,
+   "type": "mcq",
+   "section": "3. Reading (2): Shoes",
+   "prompt": "A title for this passage could be:",
+   "options": [
+    "Shoes from Around the World",
+    "A History of the High Heel",
+    "Two Important Shoemakers",
+    "Shoes of the Future"
+   ],
+   "correct": 2,
+   "points": 1,
+   "explain": "القطعة بتتكلم عن مصممين أحذية: Blahnik و Graziosi.",
+   "passage": "Stylish, futuristic, different - these are some of the words used to describe Manolo Blahnik’s and Dave Graziosi’s shoes. What makes their shoes so special?\n\nBorn to a Spanish mother and a Czech father, Manolo Blahnik grew up in the Canary Islands near North Africa. In his twenties, he moved to New York City and began to design shoes for women. Today, his high heels (often called “Manolos”) are known around the world. “Women love my shoes,” says Blahnik. “Some never take them off.”\n\nWhy are his shoes so popular? Yes, they’re beautiful. On the other hand, his high heels aren’t always particularly comfortable. They’re also costly; prices range from hundreds to thousands of dollars. Maybe the best answer is this: each pair of Manolos is a work of art - like a painting by Picasso. But aren’t they just shoes? “Yes, only shoes,” says Blahnik. “But, if they bring a bit of happiness to someone, then, perhaps, they are something more than shoes.”\n\nAt $30,000 a pair, moon boots aren’t cheap. But to walk in space, you need high tech shoes—like those designed by Dave Graziosi. He and his team are making space boots for NASA. “We’re planning for the moon and beyond,” he says.\n\nThe latest space boot is the M2 Trekker. These boots are smaller and weigh less than the ones Neil Armstrong wore to the moon. In them, astronauts can walk comfortably on the moon’s rocky surface. M2 Trekkers also protect astronauts’ feet from extreme cold and heat. They can be worn in temperatures ranging from -212°C (-350°F) to +177°C (+350°F). They are truly more than just a shoe!"
+  },
+  {
+   "position": 21,
+   "type": "mcq",
+   "section": "3. Reading (2): Shoes",
+   "prompt": "People often call Manolo Blahnik’s shoes ______.",
+   "options": [
+    "Canaries",
+    "Manolos",
+    "Picassos",
+    "Blahniks"
+   ],
+   "correct": 1,
+   "points": 1,
+   "explain": "النص: often called Manolos.",
+   "passage": "Stylish, futuristic, different - these are some of the words used to describe Manolo Blahnik’s and Dave Graziosi’s shoes. What makes their shoes so special?\n\nBorn to a Spanish mother and a Czech father, Manolo Blahnik grew up in the Canary Islands near North Africa. In his twenties, he moved to New York City and began to design shoes for women. Today, his high heels (often called “Manolos”) are known around the world. “Women love my shoes,” says Blahnik. “Some never take them off.”\n\nWhy are his shoes so popular? Yes, they’re beautiful. On the other hand, his high heels aren’t always particularly comfortable. They’re also costly; prices range from hundreds to thousands of dollars. Maybe the best answer is this: each pair of Manolos is a work of art - like a painting by Picasso. But aren’t they just shoes? “Yes, only shoes,” says Blahnik. “But, if they bring a bit of happiness to someone, then, perhaps, they are something more than shoes.”\n\nAt $30,000 a pair, moon boots aren’t cheap. But to walk in space, you need high tech shoes—like those designed by Dave Graziosi. He and his team are making space boots for NASA. “We’re planning for the moon and beyond,” he says.\n\nThe latest space boot is the M2 Trekker. These boots are smaller and weigh less than the ones Neil Armstrong wore to the moon. In them, astronauts can walk comfortably on the moon’s rocky surface. M2 Trekkers also protect astronauts’ feet from extreme cold and heat. They can be worn in temperatures ranging from -212°C (-350°F) to +177°C (+350°F). They are truly more than just a shoe!"
+  },
+  {
+   "position": 22,
+   "type": "mcq",
+   "section": "3. Reading (2): Shoes",
+   "prompt": "Which sentence about the M2 Trekkers is NOT TRUE?",
+   "options": [
+    "They can be worn in very hot or cold temperatures.",
+    "They cost a lot of money.",
+    "Neil Armstrong wore them on the moon.",
+    "Astronauts wear them."
+   ],
+   "correct": 2,
+   "points": 1,
+   "explain": "أرمسترونج لبس حذاء أقدم منه.",
+   "passage": "Stylish, futuristic, different - these are some of the words used to describe Manolo Blahnik’s and Dave Graziosi’s shoes. What makes their shoes so special?\n\nBorn to a Spanish mother and a Czech father, Manolo Blahnik grew up in the Canary Islands near North Africa. In his twenties, he moved to New York City and began to design shoes for women. Today, his high heels (often called “Manolos”) are known around the world. “Women love my shoes,” says Blahnik. “Some never take them off.”\n\nWhy are his shoes so popular? Yes, they’re beautiful. On the other hand, his high heels aren’t always particularly comfortable. They’re also costly; prices range from hundreds to thousands of dollars. Maybe the best answer is this: each pair of Manolos is a work of art - like a painting by Picasso. But aren’t they just shoes? “Yes, only shoes,” says Blahnik. “But, if they bring a bit of happiness to someone, then, perhaps, they are something more than shoes.”\n\nAt $30,000 a pair, moon boots aren’t cheap. But to walk in space, you need high tech shoes—like those designed by Dave Graziosi. He and his team are making space boots for NASA. “We’re planning for the moon and beyond,” he says.\n\nThe latest space boot is the M2 Trekker. These boots are smaller and weigh less than the ones Neil Armstrong wore to the moon. In them, astronauts can walk comfortably on the moon’s rocky surface. M2 Trekkers also protect astronauts’ feet from extreme cold and heat. They can be worn in temperatures ranging from -212°C (-350°F) to +177°C (+350°F). They are truly more than just a shoe!"
+  },
+  {
+   "position": 23,
+   "type": "mcq",
+   "section": "3. Reading (2): Shoes",
+   "prompt": "NASA is a U.S. organization responsible for ______.",
+   "options": [
+    "agriculture",
+    "industry",
+    "trade",
+    "space travel"
+   ],
+   "correct": 3,
+   "points": 1,
+   "explain": "ناسا مسؤولة عن الفضاء.",
+   "passage": "Stylish, futuristic, different - these are some of the words used to describe Manolo Blahnik’s and Dave Graziosi’s shoes. What makes their shoes so special?\n\nBorn to a Spanish mother and a Czech father, Manolo Blahnik grew up in the Canary Islands near North Africa. In his twenties, he moved to New York City and began to design shoes for women. Today, his high heels (often called “Manolos”) are known around the world. “Women love my shoes,” says Blahnik. “Some never take them off.”\n\nWhy are his shoes so popular? Yes, they’re beautiful. On the other hand, his high heels aren’t always particularly comfortable. They’re also costly; prices range from hundreds to thousands of dollars. Maybe the best answer is this: each pair of Manolos is a work of art - like a painting by Picasso. But aren’t they just shoes? “Yes, only shoes,” says Blahnik. “But, if they bring a bit of happiness to someone, then, perhaps, they are something more than shoes.”\n\nAt $30,000 a pair, moon boots aren’t cheap. But to walk in space, you need high tech shoes—like those designed by Dave Graziosi. He and his team are making space boots for NASA. “We’re planning for the moon and beyond,” he says.\n\nThe latest space boot is the M2 Trekker. These boots are smaller and weigh less than the ones Neil Armstrong wore to the moon. In them, astronauts can walk comfortably on the moon’s rocky surface. M2 Trekkers also protect astronauts’ feet from extreme cold and heat. They can be worn in temperatures ranging from -212°C (-350°F) to +177°C (+350°F). They are truly more than just a shoe!"
+  },
+  {
+   "position": 24,
+   "type": "mcq",
+   "section": "3. Reading (2): Shoes",
+   "prompt": "We can add -y to nouns to form ______, e.g., rocky, dirty, sunny, smelly.",
+   "options": [
+    "conjunctions",
+    "adverbs",
+    "adjectives",
+    "verbs"
+   ],
+   "correct": 2,
+   "points": 1,
+   "explain": "إضافة y للاسم بتعمل صفة.",
+   "passage": "Stylish, futuristic, different - these are some of the words used to describe Manolo Blahnik’s and Dave Graziosi’s shoes. What makes their shoes so special?\n\nBorn to a Spanish mother and a Czech father, Manolo Blahnik grew up in the Canary Islands near North Africa. In his twenties, he moved to New York City and began to design shoes for women. Today, his high heels (often called “Manolos”) are known around the world. “Women love my shoes,” says Blahnik. “Some never take them off.”\n\nWhy are his shoes so popular? Yes, they’re beautiful. On the other hand, his high heels aren’t always particularly comfortable. They’re also costly; prices range from hundreds to thousands of dollars. Maybe the best answer is this: each pair of Manolos is a work of art - like a painting by Picasso. But aren’t they just shoes? “Yes, only shoes,” says Blahnik. “But, if they bring a bit of happiness to someone, then, perhaps, they are something more than shoes.”\n\nAt $30,000 a pair, moon boots aren’t cheap. But to walk in space, you need high tech shoes—like those designed by Dave Graziosi. He and his team are making space boots for NASA. “We’re planning for the moon and beyond,” he says.\n\nThe latest space boot is the M2 Trekker. These boots are smaller and weigh less than the ones Neil Armstrong wore to the moon. In them, astronauts can walk comfortably on the moon’s rocky surface. M2 Trekkers also protect astronauts’ feet from extreme cold and heat. They can be worn in temperatures ranging from -212°C (-350°F) to +177°C (+350°F). They are truly more than just a shoe!"
+  },
+  {
+   "position": 25,
+   "type": "mcq",
+   "section": "3. Reading (2): Shoes",
+   "prompt": "One of the drawbacks of Manolo’s shoes is that they are ______.",
+   "options": [
+    "beautiful",
+    "large",
+    "small",
+    "expensive"
+   ],
+   "correct": 3,
+   "points": 1,
+   "explain": "النص قال إنها costly.",
+   "passage": "Stylish, futuristic, different - these are some of the words used to describe Manolo Blahnik’s and Dave Graziosi’s shoes. What makes their shoes so special?\n\nBorn to a Spanish mother and a Czech father, Manolo Blahnik grew up in the Canary Islands near North Africa. In his twenties, he moved to New York City and began to design shoes for women. Today, his high heels (often called “Manolos”) are known around the world. “Women love my shoes,” says Blahnik. “Some never take them off.”\n\nWhy are his shoes so popular? Yes, they’re beautiful. On the other hand, his high heels aren’t always particularly comfortable. They’re also costly; prices range from hundreds to thousands of dollars. Maybe the best answer is this: each pair of Manolos is a work of art - like a painting by Picasso. But aren’t they just shoes? “Yes, only shoes,” says Blahnik. “But, if they bring a bit of happiness to someone, then, perhaps, they are something more than shoes.”\n\nAt $30,000 a pair, moon boots aren’t cheap. But to walk in space, you need high tech shoes—like those designed by Dave Graziosi. He and his team are making space boots for NASA. “We’re planning for the moon and beyond,” he says.\n\nThe latest space boot is the M2 Trekker. These boots are smaller and weigh less than the ones Neil Armstrong wore to the moon. In them, astronauts can walk comfortably on the moon’s rocky surface. M2 Trekkers also protect astronauts’ feet from extreme cold and heat. They can be worn in temperatures ranging from -212°C (-350°F) to +177°C (+350°F). They are truly more than just a shoe!"
+  },
+  {
+   "position": 26,
+   "type": "mcq",
+   "section": "3. Reading (2): Shoes",
+   "prompt": "To walk in space, you have to wear ______ shoes.",
+   "options": [
+    "high heel",
+    "developed",
+    "low heel",
+    "low tech"
+   ],
+   "correct": 1,
+   "points": 1,
+   "explain": "محتاج أحذية high tech، يعني متطورة.",
+   "passage": "Stylish, futuristic, different - these are some of the words used to describe Manolo Blahnik’s and Dave Graziosi’s shoes. What makes their shoes so special?\n\nBorn to a Spanish mother and a Czech father, Manolo Blahnik grew up in the Canary Islands near North Africa. In his twenties, he moved to New York City and began to design shoes for women. Today, his high heels (often called “Manolos”) are known around the world. “Women love my shoes,” says Blahnik. “Some never take them off.”\n\nWhy are his shoes so popular? Yes, they’re beautiful. On the other hand, his high heels aren’t always particularly comfortable. They’re also costly; prices range from hundreds to thousands of dollars. Maybe the best answer is this: each pair of Manolos is a work of art - like a painting by Picasso. But aren’t they just shoes? “Yes, only shoes,” says Blahnik. “But, if they bring a bit of happiness to someone, then, perhaps, they are something more than shoes.”\n\nAt $30,000 a pair, moon boots aren’t cheap. But to walk in space, you need high tech shoes—like those designed by Dave Graziosi. He and his team are making space boots for NASA. “We’re planning for the moon and beyond,” he says.\n\nThe latest space boot is the M2 Trekker. These boots are smaller and weigh less than the ones Neil Armstrong wore to the moon. In them, astronauts can walk comfortably on the moon’s rocky surface. M2 Trekkers also protect astronauts’ feet from extreme cold and heat. They can be worn in temperatures ranging from -212°C (-350°F) to +177°C (+350°F). They are truly more than just a shoe!"
+  },
+  {
+   "position": 27,
+   "type": "mcq",
+   "section": "3. Reading (2): Shoes",
+   "prompt": "A synonym for “range” (prices range from …) is ______.",
+   "options": [
+    "verify",
+    "confirm",
+    "attach",
+    "vary"
+   ],
+   "correct": 3,
+   "points": 1,
+   "explain": "range from يعني تتفاوت: vary.",
+   "passage": "Stylish, futuristic, different - these are some of the words used to describe Manolo Blahnik’s and Dave Graziosi’s shoes. What makes their shoes so special?\n\nBorn to a Spanish mother and a Czech father, Manolo Blahnik grew up in the Canary Islands near North Africa. In his twenties, he moved to New York City and began to design shoes for women. Today, his high heels (often called “Manolos”) are known around the world. “Women love my shoes,” says Blahnik. “Some never take them off.”\n\nWhy are his shoes so popular? Yes, they’re beautiful. On the other hand, his high heels aren’t always particularly comfortable. They’re also costly; prices range from hundreds to thousands of dollars. Maybe the best answer is this: each pair of Manolos is a work of art - like a painting by Picasso. But aren’t they just shoes? “Yes, only shoes,” says Blahnik. “But, if they bring a bit of happiness to someone, then, perhaps, they are something more than shoes.”\n\nAt $30,000 a pair, moon boots aren’t cheap. But to walk in space, you need high tech shoes—like those designed by Dave Graziosi. He and his team are making space boots for NASA. “We’re planning for the moon and beyond,” he says.\n\nThe latest space boot is the M2 Trekker. These boots are smaller and weigh less than the ones Neil Armstrong wore to the moon. In them, astronauts can walk comfortably on the moon’s rocky surface. M2 Trekkers also protect astronauts’ feet from extreme cold and heat. They can be worn in temperatures ranging from -212°C (-350°F) to +177°C (+350°F). They are truly more than just a shoe!"
+  },
+  {
+   "position": 28,
+   "type": "mcq",
+   "section": "4. Language",
+   "prompt": "My car engine doesn’t start; I will ______ a mechanic check it.",
+   "options": [
+    "allow",
+    "have",
+    "get",
+    "force"
+   ],
+   "correct": 1,
+   "points": 2,
+   "explain": "have + شخص + المصدر."
+  },
+  {
+   "position": 29,
+   "type": "mcq",
+   "section": "4. Language",
+   "prompt": "She ______ her flat painted two weeks ago.",
+   "options": [
+    "got",
+    "had",
+    "let",
+    "both A and B"
+   ],
+   "correct": 3,
+   "points": 2,
+   "explain": "got أو had + شيء + P.P."
+  },
+  {
+   "position": 30,
+   "type": "mcq",
+   "section": "4. Language",
+   "prompt": "I usually ______ once a month.",
+   "options": [
+    "have my car checked",
+    "get my car",
+    "have checked my car",
+    "make my car"
+   ],
+   "correct": 0,
+   "points": 2,
+   "explain": "have + شيء + P.P."
+  },
+  {
+   "position": 31,
+   "type": "mcq",
+   "section": "4. Language",
+   "prompt": "She was ______ to leave as she was tired.",
+   "options": [
+    "allowed",
+    "had",
+    "let",
+    "got"
+   ],
+   "correct": 0,
+   "points": 2,
+   "explain": "be allowed to + المصدر."
+  },
+  {
+   "position": 32,
+   "type": "mcq",
+   "section": "4. Language",
+   "prompt": "The brainstorming made my ______ better.",
+   "options": [
+    "think",
+    "thinking",
+    "to think",
+    "to thinking"
+   ],
+   "correct": 1,
+   "points": 2,
+   "explain": "بعد my محتاجين اسم: thinking."
+  },
+  {
+   "position": 33,
+   "type": "mcq",
+   "section": "4. Language",
+   "prompt": "We ______ our furniture polished since last Saturday. The carpenter is still doing it.",
+   "options": [
+    "had",
+    "have had",
+    "has had",
+    "have been having"
+   ],
+   "correct": 3,
+   "points": 2,
+   "explain": "لسه مستمر: مضارع تام مستمر."
+  },
+  {
+   "position": 34,
+   "type": "mcq",
+   "section": "4. Language",
+   "prompt": "I always accompany Ola and make ______ feel safe.",
+   "options": [
+    "she",
+    "herself",
+    "hers",
+    "her"
+   ],
+   "correct": 3,
+   "points": 2,
+   "explain": "make + ضمير مفعول + المصدر."
+  },
+  {
+   "position": 35,
+   "type": "mcq",
+   "section": "4. Language",
+   "prompt": "He wants ______ him.",
+   "options": [
+    "me to help",
+    "to help",
+    "I helping",
+    "to me help"
+   ],
+   "correct": 0,
+   "points": 2,
+   "explain": "want + مفعول + to + المصدر."
+  },
+  {
+   "position": 36,
+   "type": "mcq",
+   "section": "5. Translation",
+   "prompt": "Constructing new industrial projects can lead to our economic development.",
+   "options": [
+    "إنشاء المشروعات الصناعية الجديدة يستطيع أن يقود إلى تنميتنا الاقتصادية.",
+    "إنشاء الصناعات التشريعية الجديدة يستطيع أن يقود إلى تنميتنا الاقتصادية.",
+    "إنشاء المشروعات الصناعية الجديدة يقود إلى استطاعة تنميتنا الاقتصادية.",
+    "إنشاء المشروعات الجديدة يستطيع أن يقود صناعيًا إلى تنميتنا الاقتصادية."
+   ],
+   "correct": 0,
+   "points": 2,
+   "explain": "الوحيدة اللي نقلت المعنى بالترتيب الصح."
+  },
+  {
+   "position": 37,
+   "type": "mcq",
+   "section": "5. Translation",
+   "prompt": "Both teachers and students have to keep pace with the new wave of technology.",
+   "options": [
+    "كل من المعلمين والطلاب يسايروا بجد موجة التكنولوجيا الجديدة.",
+    "كل من المعلمين والطلاب يواجهوا مسيرة التكنولوجيا الجديدة.",
+    "على كل من المعلمين والطلاب أن يواجهوا سير التكنولوجيا الجديدة.",
+    "على كل من المعلمين والطلاب أن يسايروا موجة التكنولوجيا الجديدة."
+   ],
+   "correct": 3,
+   "points": 2,
+   "explain": "have to = على، و keep pace with = يساير."
+  },
+  {
+   "position": 38,
+   "type": "mcq",
+   "section": "5. Translation",
+   "prompt": "العقل البشري نعمة كبيرة تميز الإنسان عن بقية الكائنات الحية بالقدرة على التفكير والتخطيط والإبداع.",
+   "options": [
+    "The human mind is a great blessing which distinguishes the human from other living creatures with his ability to think, plan and innovate.",
+    "The human mind is a great blessing distinguishes the human from other living creatures with his ability to think, plan and innovate.",
+    "The human mind is a great blessing which distinguishes the human other living creatures with his ability to think, plan and innovate.",
+    "The human mind is a great blessing which distinguishes the human from another living creatures with his ability to think, plan and innovate."
+   ],
+   "correct": 0,
+   "points": 2,
+   "explain": "distinguish from، و other مع الجمع."
+  },
+  {
+   "position": 39,
+   "type": "mcq",
+   "section": "5. Translation",
+   "prompt": "الأطفال المشردون هم ضحايا الفقر وعدم تحمل الأغنياء لمسئولياتهم تجاه التكافل الاجتماعي.",
+   "options": [
+    "Homeless children are the victims of poverty and rich people’s doing their responsibilities in social solidarity.",
+    "Homeless children are the victims of poverty and rich people’s not doing there responsibilities in social solidarity.",
+    "Homeless children are the victims of poverty and rich people’s not doing their responsibilities social solidarity.",
+    "Homeless children are the victims of poverty and rich people’s not doing their responsibilities in social solidarity."
+   ],
+   "correct": 3,
+   "points": 2,
+   "explain": "فيها النفي not و their و in."
+  },
+  {
+   "position": 40,
+   "type": "essay",
+   "section": "6. The Count of Monte Cristo",
+   "prompt": "What does Abbé Faria’s decision to share his wisdom show about his character?",
+   "minWords": 15,
+   "points": 2,
+   "auto": true,
+   "model": "It shows that he is generous, kind and wise, and that he likes to help others and share his knowledge even in prison.",
+   "kw": [
+    "generous|kind|good|selfless|caring",
+    "wise|wisdom|knowledg|educated|clever",
+    "help|share|teach|pass",
+    "other|edmond|people|him"
+   ],
+   "explain": "بيدل على الكرم والحكمة وحب مساعدة غيره."
+  },
+  {
+   "position": 41,
+   "type": "essay",
+   "section": "6. The Count of Monte Cristo",
+   "prompt": "Faria was more than a teacher for Edmond. Illustrate.",
+   "minWords": 15,
+   "points": 2,
+   "auto": true,
+   "model": "He was like a father and a friend to Edmond; he gave him hope, helped him discover who betrayed him and told him about the treasure.",
+   "kw": [
+    "father|friend|family",
+    "hope|support|encourag|help",
+    "betray|enem|truth|plot",
+    "treasure|money|wealth|escape|free"
+   ],
+   "explain": "كان أب وصديق، وإداله الأمل وعرّفه مين خانه وسر الكنز."
+  },
+  {
+   "position": 42,
+   "type": "essay",
+   "section": "7. Writing",
+   "prompt": "Write a six-line body paragraph of an essay about:\n“The skills needed for the future workforce”",
+   "minWords": 60,
+   "points": 5,
+   "auto": true,
+   "explain": "جملة رئيسية، وبعدها المهارات بأمثلة، وجملة ختام."
+  }
+ ]
+}
